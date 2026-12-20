@@ -29,3 +29,8 @@ Tarayıcıdan `http://localhost:5000` adresine girilebilir.
 - `POST /api/tahmin-et`
 - `POST /api/durum-guncelle`
 - `POST /api/model-egit`
+
+## Proje Bağlantıları
+
+- **Medium Yazısı (Docker Kurulumu ve Detaylar):** https://medium.com/@ilberturkyilmaz/docker-postgresql-ve-scikit-learn-ile-kredi-riski-tahmin-projesi-9b96e4744fea
+- **YouTube Demo Videosu:** https://youtu.be/aazEwMlkBp4
