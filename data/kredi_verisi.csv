@@ -1,0 +1,1001 @@
+ad_soyad,yas,aylik_gelir,calisma_yili,ev_durumu,meslek_adi,kredi_tutari,vade_ay,kredi_amaci,gecmis_gecikme,gercek_durum
+Hakan Celik,39,62103.99,7,Kiraci,Muhendis,134775.53,48,Isletme,0,1
+Mert Kurt,57,32035.4,6,Kiraci,Teknisyen,275185.82,12,Arac,1,1
+Elif Dogan,35,48263.15,10,Kiraci,Ogretmen,69226.78,6,Ihtiyac,1,0
+Ceren Aslan,40,36060.44,20,Kiraci,Muhendis,388950.73,48,Konut,1,0
+Pinar Aydin,46,12000,8,Ev Sahibi,Serbest Calisan,451578.83,12,Arac,1,1
+Kaan Aydin,46,113526.9,8,Kiraci,Doktor,187784.64,6,Egitim,0,1
+Ayse Aslan,35,44189.17,10,Aile Yani,Ogretmen,44288.68,12,Egitim,0,0
+Kerem Simsek,59,24409.7,12,Ev Sahibi,Memur,490101.97,12,Arac,0,1
+Oguz Cetin,46,26668.31,12,Ev Sahibi,Teknisyen,208198.33,6,Egitim,1,0
+Kerem Dogan,49,22361.91,5,Aile Yani,Muhendis,117620.15,12,Ihtiyac,0,0
+Hakan Arslan,54,42885.44,19,Ev Sahibi,Serbest Calisan,468973.63,12,Isletme,1,0
+Ali Kilic,41,68670.17,7,Aile Yani,Serbest Calisan,114628.04,6,Ihtiyac,4,1
+Emre Sahin,57,31083.03,5,Kiraci,Satis Temsilcisi,125555.7,12,Ihtiyac,1,1
+Oguz Kilic,55,43618.91,14,Kiraci,Memur,62173.52,12,Egitim,0,0
+Mehmet Aydin,24,67981.59,2,Aile Yani,Muhendis,42123.93,36,Ihtiyac,0,0
+Selin Cetin,28,72457.29,6,Aile Yani,Doktor,148958.38,6,Ihtiyac,0,0
+Derya Celik,34,34057.73,8,Ev Sahibi,Ogretmen,204269.45,24,Ihtiyac,2,0
+Ali Kaya,56,37405.98,26,Kiraci,Satis Temsilcisi,98314.88,24,Ihtiyac,0,0
+Mehmet Yildiz,46,50990.52,8,Ev Sahibi,Memur,164753.59,36,Egitim,1,0
+Can Arslan,25,84365.17,4,Kiraci,Doktor,112741.65,36,Ihtiyac,0,0
+Mustafa Yildiz,26,67857.56,5,Aile Yani,Muhendis,133678.41,6,Egitim,1,0
+Buse Simsek,38,31222.59,6,Ev Sahibi,Teknisyen,147327.66,24,Ihtiyac,0,0
+Mustafa Yilmaz,58,44342.45,3,Ev Sahibi,Memur,452345.67,24,Isletme,0,0
+Gozde Ozkan,61,32288.89,25,Aile Yani,Satis Temsilcisi,150994.69,12,Ihtiyac,0,0
+Kaan Ozkan,40,89487.69,19,Kiraci,Doktor,302163.62,36,Isletme,3,0
+Mustafa Cetin,24,40222.6,0,Aile Yani,Esnaf,105576.28,24,Ihtiyac,0,1
+Damla Sahin,45,25975.28,18,Ev Sahibi,Teknisyen,569889.6,12,Arac,2,1
+Mert Celik,57,53337.26,28,Kiraci,Memur,194694.93,24,Isletme,4,0
+Damla Cetin,43,67659.56,13,Kiraci,Muhendis,176411.77,6,Ihtiyac,0,0
+Selin Aydin,51,72892.25,11,Ev Sahibi,Doktor,54591.61,18,Ihtiyac,0,0
+Tolga Ozdemir,54,34221.19,12,Kiraci,Memur,194792.87,18,Ihtiyac,0,0
+Kerem Kaya,49,56250.85,11,Kiraci,Muhendis,323337.95,24,Arac,0,0
+Ahmet Kurt,56,32972.61,21,Kiraci,Serbest Calisan,181488.22,36,Arac,1,0
+Ali Arslan,48,28837.81,10,Ev Sahibi,Teknisyen,573163.65,24,Arac,1,0
+Deniz Yilmaz,35,44434.83,13,Kiraci,Ogretmen,454032.25,48,Arac,2,0
+Kaan Yildiz,40,25839.86,16,Ev Sahibi,Satis Temsilcisi,193947.44,36,Isletme,0,0
+Ahmet Kaya,52,43824.5,19,Kiraci,Ogretmen,54859.22,24,Egitim,0,0
+Hakan Yilmaz,28,43620.04,6,Kiraci,Serbest Calisan,400832.61,12,Arac,0,0
+Oguz Kurt,24,12000,1,Kiraci,Ogrenci,815691.16,48,Konut,1,1
+Kerem Aydin,39,31750.93,16,Kiraci,Esnaf,549319.54,60,Konut,0,0
+Emre Sahin,31,43859.88,11,Kiraci,Ogretmen,178019.57,48,Arac,0,0
+Serkan Yilmaz,58,12000,12,Ev Sahibi,Serbest Calisan,551238.69,48,Arac,0,0
+Derya Polat,53,35350.45,7,Kiraci,Serbest Calisan,178619.18,12,Egitim,2,0
+Irem Ozkan,47,54767.6,18,Kiraci,Muhendis,109648.18,6,Ihtiyac,0,0
+Ece Dogan,46,42190.79,8,Ev Sahibi,Ogretmen,18973.57,36,Ihtiyac,0,0
+Mert Demir,63,46170.24,1,Ev Sahibi,Esnaf,46238.38,12,Ihtiyac,0,0
+Can Kara,45,12737.52,5,Kiraci,Satis Temsilcisi,489200.94,60,Konut,0,1
+Yusuf Simsek,46,39204.6,12,Kiraci,Satis Temsilcisi,556421.97,60,Konut,2,0
+Ali Simsek,44,29404.26,17,Kiraci,Esnaf,189163.0,24,Ihtiyac,0,0
+Hakan Kara,49,30362.79,5,Ev Sahibi,Satis Temsilcisi,807446.97,72,Konut,0,0
+Buse Ozdemir,37,40416.81,2,Kiraci,Ogretmen,151978.64,18,Egitim,0,0
+Burak Koc,38,80010.06,10,Kiraci,Doktor,120908.59,12,Egitim,0,0
+Selin Ozkan,52,40339.16,20,Ev Sahibi,Esnaf,97902.23,12,Ihtiyac,0,0
+Selin Ozkan,49,27035.68,23,Kiraci,Teknisyen,62260.3,12,Ihtiyac,0,0
+Tolga Yildiz,52,76284.52,8,Ev Sahibi,Doktor,35607.85,12,Ihtiyac,0,0
+Yusuf Yilmaz,30,36212.69,4,Ev Sahibi,Satis Temsilcisi,355147.86,48,Isletme,0,1
+Yusuf Koc,43,45215.16,5,Kiraci,Memur,28395.4,24,Ihtiyac,0,0
+Mehmet Sahin,58,63798.38,30,Ev Sahibi,Doktor,865370.0,96,Konut,0,0
+Ece Kara,59,38199.93,13,Kiraci,Ogretmen,1155451.67,48,Konut,1,1
+Mustafa Yildiz,57,46542.74,2,Kiraci,Ogretmen,164687.93,36,Arac,1,0
+Ece Demir,38,20664.9,18,Kiraci,Satis Temsilcisi,441435.63,36,Arac,2,1
+Burak Arslan,58,33885.8,29,Kiraci,Teknisyen,208248.63,36,Egitim,0,0
+Irem Kaya,42,37983.81,19,Aile Yani,Serbest Calisan,838919.24,36,Konut,4,1
+Kerem Simsek,33,41906.49,7,Ev Sahibi,Muhendis,274353.99,48,Isletme,4,1
+Elif Dogan,28,36084.85,2,Ev Sahibi,Ogretmen,425426.41,12,Isletme,0,1
+Ayse Celik,25,15087.08,2,Aile Yani,Ogrenci,174391.84,36,Arac,1,0
+Ece Kaya,57,104295.23,4,Kiraci,Doktor,214495.1,36,Ihtiyac,2,0
+Yusuf Ozkan,48,62556.59,2,Ev Sahibi,Muhendis,359083.88,24,Isletme,0,0
+Merve Ozdemir,52,40348.97,15,Kiraci,Memur,303296.36,24,Isletme,2,1
+Derya Cetin,54,44797.87,8,Ev Sahibi,Ogretmen,219774.98,24,Egitim,2,0
+Selin Kilic,56,35225.87,12,Ev Sahibi,Ogretmen,132218.52,12,Egitim,2,0
+Ayse Koc,46,50684.99,12,Kiraci,Satis Temsilcisi,212789.01,12,Ihtiyac,0,0
+Pinar Celik,50,20554.5,3,Kiraci,Serbest Calisan,444651.6,24,Arac,0,0
+Kerem Dogan,47,40813.1,20,Kiraci,Satis Temsilcisi,579362.82,48,Arac,2,1
+Mustafa Aydin,40,32783.25,7,Ev Sahibi,Satis Temsilcisi,193878.74,24,Egitim,0,0
+Ahmet Kaya,25,36650.74,2,Kiraci,Ogretmen,456810.17,24,Arac,0,1
+Pinar Aslan,37,39270.44,15,Kiraci,Teknisyen,67341.98,6,Ihtiyac,2,0
+Yusuf Ozkan,50,69959.93,30,Kiraci,Doktor,262544.2,36,Arac,0,0
+Selin Celik,58,19629.47,11,Ev Sahibi,Ogretmen,363291.93,36,Isletme,0,0
+Tolga Kaya,53,48827.18,26,Kiraci,Serbest Calisan,87225.8,12,Egitim,1,0
+Kaan Sahin,62,50091.74,20,Ev Sahibi,Satis Temsilcisi,209135.31,36,Arac,0,0
+Can Sahin,45,30641.95,16,Ev Sahibi,Esnaf,477675.13,36,Isletme,1,0
+Ali Kara,21,19096.83,0,Aile Yani,Ogrenci,421835.06,36,Isletme,0,1
+Kerem Ozkan,45,57927.36,21,Ev Sahibi,Muhendis,91152.1,12,Egitim,0,0
+Deniz Dogan,36,26212.49,2,Kiraci,Serbest Calisan,38918.57,6,Egitim,3,1
+Selin Celik,56,46949.18,4,Aile Yani,Muhendis,125739.46,36,Egitim,1,0
+Elif Celik,61,58525.89,13,Kiraci,Esnaf,106162.65,12,Ihtiyac,2,1
+Oguz Kilic,63,41714.38,11,Aile Yani,Teknisyen,429676.43,12,Isletme,1,0
+Irem Yilmaz,43,84314.15,7,Ev Sahibi,Muhendis,821076.62,96,Konut,0,0
+Ayse Sahin,60,36170.41,0,Aile Yani,Esnaf,509331.22,12,Arac,1,1
+Ahmet Kilic,37,59066.81,10,Ev Sahibi,Esnaf,201142.19,12,Arac,0,0
+Merve Simsek,54,62206.42,7,Kiraci,Muhendis,308580.49,48,Isletme,1,1
+Selin Aslan,28,38226.05,7,Aile Yani,Memur,45408.43,12,Ihtiyac,0,0
+Deniz Dogan,60,37687.27,16,Kiraci,Memur,447251.96,96,Konut,1,0
+Ece Aydin,51,37296.74,12,Kiraci,Memur,91731.71,12,Egitim,1,0
+Mustafa Demir,28,65237.41,5,Kiraci,Muhendis,82577.43,6,Egitim,0,0
+Tolga Cetin,25,25972.34,2,Aile Yani,Serbest Calisan,149630.94,12,Ihtiyac,2,1
+Deniz Kilic,39,60370.26,18,Kiraci,Muhendis,878465.23,96,Konut,0,0
+Gozde Ozdemir,39,70287.53,9,Ev Sahibi,Muhendis,149755.65,6,Ihtiyac,0,0
+Ahmet Demir,35,30605.57,12,Kiraci,Esnaf,1010310.28,96,Konut,1,0
+Emre Yildiz,25,61973.32,5,Kiraci,Esnaf,99907.67,12,Egitim,1,1
+Elif Celik,59,35227.68,15,Ev Sahibi,Ogretmen,121912.78,24,Isletme,0,0
+Emre Ozdemir,29,33510.07,0,Ev Sahibi,Ogretmen,253549.82,36,Arac,0,0
+Mehmet Cetin,26,51868.74,6,Kiraci,Muhendis,74350.62,24,Egitim,0,0
+Derya Polat,45,36946.91,2,Kiraci,Memur,185391.19,36,Arac,1,0
+Tolga Yildiz,62,48332.75,3,Kiraci,Muhendis,581200.51,24,Arac,0,0
+Can Yildiz,63,41847.94,2,Kiraci,Teknisyen,995895.58,72,Konut,1,0
+Hakan Polat,62,43753.9,10,Kiraci,Ogretmen,71308.1,6,Ihtiyac,0,0
+Ece Kara,45,84560.15,9,Kiraci,Muhendis,118948.9,24,Egitim,1,0
+Kaan Kaya,58,43610.19,20,Kiraci,Memur,280209.24,36,Isletme,4,1
+Hakan Yildiz,50,37655.77,14,Kiraci,Muhendis,254966.62,36,Isletme,1,1
+Hakan Dogan,28,52665.15,8,Kiraci,Muhendis,200800.25,12,Egitim,0,0
+Emre Kilic,63,39795.34,22,Kiraci,Ogretmen,129579.02,18,Ihtiyac,2,0
+Gozde Kurt,49,48800.34,16,Ev Sahibi,Muhendis,209271.99,24,Ihtiyac,0,0
+Emre Demir,28,43986.56,8,Aile Yani,Ogretmen,84036.7,36,Ihtiyac,0,0
+Burak Yildiz,61,68553.12,25,Ev Sahibi,Esnaf,473813.55,48,Arac,1,0
+Derya Kara,37,55687.32,9,Aile Yani,Ogretmen,154052.9,36,Ihtiyac,4,1
+Yusuf Aslan,48,41601.34,5,Ev Sahibi,Teknisyen,146441.7,18,Ihtiyac,0,0
+Pinar Kurt,40,39051.32,2,Aile Yani,Serbest Calisan,104681.87,12,Ihtiyac,2,0
+Ceren Yilmaz,47,35141.87,16,Ev Sahibi,Memur,80330.4,6,Ihtiyac,2,0
+Derya Sahin,40,55274.4,15,Kiraci,Muhendis,152363.04,12,Arac,0,0
+Emre Ozkan,25,15482.39,0,Kiraci,Ogrenci,145985.11,36,Ihtiyac,0,1
+Damla Koc,23,33533.56,1,Ev Sahibi,Teknisyen,406798.67,24,Arac,1,1
+Fatma Demir,19,15835.01,1,Kiraci,Ogrenci,486292.47,36,Arac,2,1
+Kaan Celik,43,66749.14,4,Kiraci,Esnaf,174724.23,24,Ihtiyac,4,1
+Burak Sahin,51,56789.66,1,Ev Sahibi,Muhendis,206341.05,36,Ihtiyac,0,0
+Selin Ozdemir,63,51282.78,6,Ev Sahibi,Muhendis,71009.4,18,Egitim,0,0
+Ece Aslan,33,39274.66,7,Kiraci,Ogretmen,31935.36,24,Ihtiyac,0,0
+Gozde Yildiz,42,46596.5,3,Ev Sahibi,Teknisyen,102353.79,24,Egitim,0,1
+Pinar Kilic,49,24800.87,8,Ev Sahibi,Teknisyen,98273.1,36,Egitim,2,0
+Ahmet Sahin,50,46236.83,1,Kiraci,Serbest Calisan,577260.2,12,Arac,1,1
+Fatma Kilic,26,44340.99,4,Kiraci,Memur,211906.61,6,Ihtiyac,1,1
+Zeynep Ozkan,38,62556.22,14,Kiraci,Muhendis,180071.34,24,Isletme,2,0
+Damla Kara,24,14157.72,2,Kiraci,Ogrenci,440544.82,24,Isletme,2,1
+Ali Ozturk,37,67563.43,15,Ev Sahibi,Esnaf,818899.89,96,Konut,2,1
+Zeynep Koc,48,30848.79,26,Kiraci,Teknisyen,110495.81,36,Ihtiyac,0,0
+Tolga Ozkan,33,43408.07,12,Aile Yani,Satis Temsilcisi,40453.03,12,Ihtiyac,0,0
+Ceren Aydin,55,41311.59,28,Ev Sahibi,Ogretmen,209780.41,36,Isletme,1,0
+Hakan Yildiz,59,40984.92,4,Aile Yani,Teknisyen,204405.59,6,Ihtiyac,2,1
+Mehmet Simsek,35,40537.64,13,Aile Yani,Ogretmen,438858.28,36,Arac,0,0
+Oguz Aslan,26,50006.81,5,Kiraci,Ogretmen,139365.35,18,Ihtiyac,2,1
+Pinar Kilic,21,13113.09,1,Kiraci,Ogrenci,107167.18,12,Ihtiyac,0,1
+Zeynep Polat,32,50231.65,5,Ev Sahibi,Memur,219173.73,24,Ihtiyac,0,0
+Ahmet Demir,26,15810.81,0,Ev Sahibi,Ogrenci,547052.76,48,Arac,0,1
+Ali Cetin,38,59245.07,11,Ev Sahibi,Muhendis,54904.34,36,Egitim,0,0
+Ece Ozkan,61,38782.46,21,Ev Sahibi,Ogretmen,594054.45,36,Arac,1,0
+Merve Aslan,24,40278.62,0,Kiraci,Teknisyen,422817.24,24,Arac,0,0
+Burak Aslan,23,12000,2,Kiraci,Ogrenci,604821.98,36,Konut,0,1
+Elif Simsek,62,36844.53,0,Kiraci,Ogretmen,331389.73,24,Isletme,1,0
+Burak Kurt,61,36065.13,24,Kiraci,Satis Temsilcisi,209382.06,6,Ihtiyac,0,0
+Elif Sahin,35,30375.15,13,Kiraci,Memur,968291.78,48,Konut,0,0
+Oguz Koc,42,24246.52,5,Kiraci,Teknisyen,192869.15,18,Egitim,1,1
+Mert Ozdemir,36,36865.19,9,Kiraci,Teknisyen,365911.54,36,Arac,0,0
+Deniz Aslan,47,22491.87,26,Ev Sahibi,Serbest Calisan,210839.31,6,Ihtiyac,0,1
+Kerem Koc,56,113177.81,8,Ev Sahibi,Doktor,135300.25,12,Egitim,0,0
+Mert Aydin,48,56593.64,10,Kiraci,Muhendis,127822.28,12,Ihtiyac,0,0
+Damla Koc,34,46003.74,12,Kiraci,Memur,135784.29,24,Isletme,0,0
+Ceren Kaya,33,45347.91,6,Aile Yani,Serbest Calisan,258797.83,48,Isletme,0,0
+Pinar Arslan,22,31061.23,1,Aile Yani,Serbest Calisan,217765.39,36,Ihtiyac,0,0
+Emre Kurt,34,43167.41,12,Kiraci,Memur,53170.81,18,Ihtiyac,2,0
+Tolga Ozturk,62,67487.25,28,Ev Sahibi,Doktor,192923.3,24,Arac,0,0
+Ahmet Ozdemir,50,39332.8,24,Kiraci,Memur,68618.4,18,Egitim,1,0
+Ali Kara,47,25013.01,21,Kiraci,Ogretmen,39070.23,18,Ihtiyac,0,0
+Emre Koc,60,63200.26,11,Ev Sahibi,Doktor,448842.5,24,Arac,1,0
+Irem Demir,55,22020.17,22,Ev Sahibi,Teknisyen,1117454.94,48,Konut,0,1
+Ayse Kurt,35,47036.67,15,Aile Yani,Memur,380961.53,48,Arac,0,0
+Oguz Arslan,47,39711.55,8,Kiraci,Satis Temsilcisi,85628.42,6,Ihtiyac,0,0
+Damla Demir,26,14418.05,0,Kiraci,Ogrenci,164504.35,24,Egitim,0,0
+Ece Aslan,56,36313.3,4,Ev Sahibi,Memur,387979.14,24,Arac,2,0
+Yusuf Kara,56,14752.91,13,Ev Sahibi,Satis Temsilcisi,71508.19,6,Ihtiyac,0,0
+Irem Yilmaz,26,34771.76,0,Aile Yani,Ogretmen,197893.66,12,Isletme,0,0
+Can Kaya,40,98028.06,7,Ev Sahibi,Doktor,152869.04,18,Egitim,0,0
+Oguz Kurt,41,60074.52,8,Kiraci,Ogretmen,350397.26,48,Isletme,0,1
+Fatma Aslan,42,36148.9,22,Kiraci,Esnaf,752491.0,48,Konut,0,0
+Derya Kara,57,58008.37,13,Ev Sahibi,Serbest Calisan,56684.03,6,Ihtiyac,3,0
+Mustafa Ozkan,34,31267.91,0,Kiraci,Satis Temsilcisi,175265.32,24,Isletme,0,0
+Ayse Arslan,19,24445.51,0,Kiraci,Ogrenci,291568.35,24,Isletme,1,0
+Zeynep Aydin,40,22273.14,12,Kiraci,Teknisyen,547265.38,48,Arac,0,0
+Selin Dogan,45,20361.92,10,Ev Sahibi,Serbest Calisan,68458.69,36,Ihtiyac,0,0
+Emre Ozturk,46,46706.4,18,Kiraci,Ogretmen,67751.99,24,Egitim,4,0
+Selin Kara,44,101038.38,5,Ev Sahibi,Doktor,496129.42,12,Isletme,0,0
+Mustafa Kaya,48,52173.48,4,Kiraci,Esnaf,118675.25,18,Ihtiyac,0,0
+Ceren Polat,53,58248.48,0,Ev Sahibi,Serbest Calisan,273633.33,36,Arac,0,0
+Oguz Cetin,33,64099.03,1,Ev Sahibi,Esnaf,66745.73,18,Egitim,0,0
+Fatma Aslan,37,35942.9,7,Ev Sahibi,Memur,359957.78,12,Isletme,0,0
+Deniz Koc,22,66371.75,2,Kiraci,Muhendis,830978.13,36,Konut,2,0
+Mert Ozturk,58,33197.59,15,Kiraci,Serbest Calisan,126321.29,6,Ihtiyac,0,0
+Ahmet Ozturk,47,31466.84,2,Kiraci,Teknisyen,925479.72,96,Konut,0,0
+Emre Demir,44,40347.63,1,Ev Sahibi,Teknisyen,140842.37,36,Egitim,0,0
+Ahmet Ozdemir,50,48127.93,15,Ev Sahibi,Esnaf,135104.4,24,Ihtiyac,0,0
+Derya Aydin,27,41928.55,4,Kiraci,Satis Temsilcisi,619176.49,36,Konut,0,0
+Ece Kilic,28,61310.58,2,Kiraci,Esnaf,196481.82,12,Arac,0,1
+Irem Dogan,22,14170.7,1,Aile Yani,Serbest Calisan,218509.69,12,Egitim,0,1
+Zeynep Yildiz,41,52581.9,8,Ev Sahibi,Muhendis,367904.09,12,Arac,0,0
+Kaan Koc,34,41003.5,7,Aile Yani,Teknisyen,142139.4,18,Ihtiyac,0,0
+Gozde Polat,42,67498.51,19,Ev Sahibi,Muhendis,487490.09,36,Isletme,1,0
+Buse Aydin,39,29729.17,12,Ev Sahibi,Ogretmen,171970.89,12,Isletme,3,1
+Serkan Ozturk,40,45238.02,2,Ev Sahibi,Memur,435001.22,24,Arac,0,0
+Elif Aslan,60,41875.43,15,Aile Yani,Muhendis,267320.28,12,Isletme,2,0
+Damla Ozkan,27,36565.54,1,Kiraci,Teknisyen,24080.82,24,Egitim,4,1
+Derya Cetin,28,62351.55,4,Kiraci,Muhendis,60311.51,18,Egitim,0,0
+Buse Kurt,23,101425.69,3,Aile Yani,Doktor,207838.61,12,Ihtiyac,0,0
+Derya Ozturk,44,46775.47,15,Ev Sahibi,Teknisyen,24160.03,6,Ihtiyac,0,0
+Ali Yildiz,37,42320.3,16,Kiraci,Serbest Calisan,192742.22,48,Isletme,1,1
+Oguz Cetin,61,43046.75,28,Kiraci,Memur,524916.81,36,Konut,0,0
+Deniz Yildiz,34,47871.4,7,Kiraci,Memur,225361.64,48,Isletme,1,0
+Fatma Kilic,61,47760.19,5,Ev Sahibi,Serbest Calisan,32374.15,12,Egitim,0,0
+Ali Yildiz,31,32792.44,8,Kiraci,Memur,369001.6,24,Arac,0,0
+Emre Yildiz,50,49121.33,19,Ev Sahibi,Ogretmen,182119.27,36,Ihtiyac,0,0
+Oguz Koc,50,44489.57,15,Kiraci,Memur,21702.49,12,Ihtiyac,0,0
+Ece Simsek,53,21580.79,17,Ev Sahibi,Esnaf,595902.13,12,Arac,1,1
+Can Cetin,63,58474.24,24,Ev Sahibi,Muhendis,191750.92,6,Ihtiyac,0,0
+Tolga Aydin,59,66382.66,22,Kiraci,Doktor,43543.17,12,Ihtiyac,2,0
+Buse Kilic,60,47274.86,17,Ev Sahibi,Teknisyen,210241.46,36,Egitim,4,0
+Ali Sahin,25,23026.5,0,Kiraci,Ogrenci,199870.9,36,Isletme,2,1
+Oguz Aslan,58,39150.56,20,Kiraci,Memur,195425.64,6,Egitim,0,0
+Serkan Kilic,53,27718.85,10,Aile Yani,Memur,214290.81,18,Ihtiyac,2,0
+Zeynep Ozturk,22,14127.34,1,Kiraci,Ogrenci,131059.13,24,Egitim,2,1
+Tolga Kaya,62,59408.46,25,Aile Yani,Muhendis,108586.22,24,Ihtiyac,0,0
+Emre Arslan,39,76432.71,2,Ev Sahibi,Doktor,166210.03,48,Isletme,1,0
+Tolga Aydin,27,47967.55,1,Ev Sahibi,Memur,154396.46,6,Ihtiyac,0,0
+Ali Cetin,52,33570.59,2,Aile Yani,Satis Temsilcisi,90350.15,18,Ihtiyac,0,0
+Tolga Sahin,31,31719.22,1,Kiraci,Satis Temsilcisi,475094.41,24,Arac,3,1
+Ece Ozturk,28,58307.61,2,Kiraci,Muhendis,225801.47,24,Isletme,0,0
+Mert Ozkan,60,37495.04,9,Aile Yani,Teknisyen,76838.11,36,Egitim,1,0
+Zeynep Arslan,37,27401.08,15,Kiraci,Satis Temsilcisi,197188.53,6,Ihtiyac,4,1
+Emre Aslan,58,21915.32,13,Kiraci,Serbest Calisan,408146.82,12,Isletme,1,1
+Can Kaya,47,32257.76,16,Kiraci,Serbest Calisan,331024.83,24,Arac,0,0
+Merve Ozturk,21,12534.89,2,Aile Yani,Ogrenci,146846.69,18,Egitim,1,1
+Pinar Aydin,27,73404.11,6,Ev Sahibi,Muhendis,149900.73,12,Egitim,0,0
+Serkan Yilmaz,44,48028.04,16,Ev Sahibi,Doktor,487399.37,36,Arac,1,0
+Damla Yilmaz,49,35820.85,8,Aile Yani,Ogretmen,116710.25,36,Egitim,0,0
+Buse Yildiz,38,48253.09,3,Ev Sahibi,Memur,352183.23,36,Konut,0,0
+Zeynep Sahin,24,95366.4,4,Aile Yani,Doktor,65893.95,18,Ihtiyac,0,0
+Fatma Celik,25,36817.56,1,Ev Sahibi,Teknisyen,544646.06,36,Arac,1,1
+Mustafa Ozkan,45,36831.09,6,Kiraci,Memur,90496.09,24,Ihtiyac,4,1
+Kaan Ozkan,37,63476.93,4,Ev Sahibi,Esnaf,187112.67,6,Ihtiyac,3,1
+Oguz Aslan,41,50699.85,3,Ev Sahibi,Serbest Calisan,489023.69,24,Isletme,1,1
+Ceren Aydin,55,33305.04,13,Aile Yani,Serbest Calisan,34593.29,12,Ihtiyac,1,0
+Buse Simsek,30,50423.94,3,Aile Yani,Muhendis,524354.93,36,Arac,0,0
+Mustafa Ozturk,59,63033.58,3,Ev Sahibi,Muhendis,391166.05,24,Arac,0,0
+Pinar Celik,41,85608.44,19,Ev Sahibi,Muhendis,65884.85,18,Ihtiyac,0,0
+Yusuf Ozdemir,33,78759.48,0,Kiraci,Esnaf,34418.68,6,Egitim,2,1
+Ahmet Kaya,36,50830.31,4,Kiraci,Esnaf,133615.77,36,Isletme,3,1
+Mustafa Ozturk,50,61960.23,25,Kiraci,Serbest Calisan,23752.75,24,Ihtiyac,0,0
+Elif Aslan,46,27464.76,21,Aile Yani,Teknisyen,106432.34,12,Ihtiyac,0,0
+Mert Arslan,57,41762.91,15,Ev Sahibi,Teknisyen,196353.77,36,Ihtiyac,0,0
+Deniz Yilmaz,24,12000,1,Aile Yani,Ogrenci,324771.57,24,Arac,0,1
+Ahmet Ozdemir,52,45585.29,16,Ev Sahibi,Muhendis,65810.7,12,Ihtiyac,0,0
+Ceren Kaya,36,23940.39,12,Aile Yani,Esnaf,136466.5,18,Ihtiyac,3,1
+Serkan Kilic,21,22217.82,2,Aile Yani,Ogrenci,316849.84,24,Isletme,0,1
+Mert Polat,55,129718.9,15,Ev Sahibi,Doktor,161972.21,18,Ihtiyac,0,0
+Serkan Sahin,55,40384.27,27,Kiraci,Esnaf,135133.42,18,Egitim,0,0
+Burak Cetin,53,33425.64,20,Kiraci,Esnaf,345483.59,36,Isletme,0,0
+Burak Aslan,40,42210.58,4,Kiraci,Ogretmen,189405.18,36,Egitim,0,0
+Ceren Polat,58,46060.73,3,Kiraci,Ogretmen,216387.83,12,Ihtiyac,1,0
+Gozde Dogan,38,40007.57,6,Ev Sahibi,Memur,15262.64,24,Ihtiyac,0,0
+Burak Cetin,46,31010.41,11,Kiraci,Teknisyen,360387.83,24,Isletme,0,1
+Pinar Kaya,42,44997.64,8,Ev Sahibi,Ogretmen,479393.29,12,Arac,0,0
+Damla Koc,49,43690.27,20,Ev Sahibi,Satis Temsilcisi,57137.85,12,Ihtiyac,0,0
+Ceren Ozkan,40,42199.51,9,Kiraci,Ogretmen,480551.44,60,Konut,0,0
+Gozde Polat,28,42666.93,0,Aile Yani,Memur,201979.02,48,Arac,0,0
+Kerem Demir,46,26244.58,5,Ev Sahibi,Satis Temsilcisi,105146.79,18,Ihtiyac,0,0
+Mehmet Sahin,28,28907.9,1,Kiraci,Esnaf,543385.84,36,Konut,2,0
+Elif Ozkan,52,41371.26,18,Ev Sahibi,Satis Temsilcisi,385722.28,24,Isletme,0,0
+Burak Yildiz,22,16558.27,0,Aile Yani,Ogrenci,183625.63,12,Ihtiyac,2,1
+Ceren Demir,57,30003.24,12,Kiraci,Muhendis,104945.52,48,Isletme,0,0
+Buse Simsek,28,31165.04,1,Ev Sahibi,Teknisyen,304741.13,48,Arac,0,0
+Buse Polat,33,32035.48,4,Kiraci,Memur,328106.73,36,Arac,1,1
+Selin Ozdemir,23,43586.15,2,Kiraci,Serbest Calisan,463282.28,12,Arac,4,1
+Yusuf Kara,42,41741.67,8,Ev Sahibi,Esnaf,561044.76,48,Arac,1,0
+Pinar Kilic,54,53411.52,25,Ev Sahibi,Esnaf,189515.54,36,Ihtiyac,0,0
+Gozde Ozturk,37,12000,1,Kiraci,Esnaf,183818.79,36,Ihtiyac,0,0
+Oguz Yilmaz,53,22815.72,19,Kiraci,Ogretmen,85571.05,18,Egitim,1,0
+Yusuf Yilmaz,32,40905.93,9,Ev Sahibi,Memur,57379.85,24,Ihtiyac,0,0
+Tolga Yilmaz,30,45835.59,10,Ev Sahibi,Memur,208316.02,18,Egitim,0,0
+Fatma Kara,51,35410.68,9,Kiraci,Ogretmen,119860.31,18,Ihtiyac,0,0
+Yusuf Arslan,52,28848.91,2,Kiraci,Satis Temsilcisi,149504.52,18,Ihtiyac,0,0
+Mert Kaya,60,30501.67,12,Kiraci,Esnaf,219481.17,18,Egitim,3,0
+Kaan Kaya,58,40342.51,26,Ev Sahibi,Teknisyen,503203.67,36,Arac,0,0
+Gozde Ozkan,28,95737.13,7,Aile Yani,Doktor,505608.1,60,Konut,1,0
+Mert Arslan,43,39612.72,11,Aile Yani,Memur,539877.02,12,Arac,0,1
+Ali Aslan,48,38542.32,1,Aile Yani,Teknisyen,217374.28,24,Ihtiyac,0,0
+Burak Demir,62,39061.04,5,Kiraci,Memur,173576.17,36,Ihtiyac,1,0
+Tolga Demir,49,43656.23,20,Kiraci,Muhendis,124425.43,18,Ihtiyac,3,0
+Tolga Kurt,22,83526.74,2,Aile Yani,Doktor,36055.19,36,Ihtiyac,1,0
+Gozde Kaya,40,40503.86,14,Kiraci,Ogretmen,498188.96,36,Isletme,4,1
+Tolga Ozturk,47,89357.8,0,Ev Sahibi,Doktor,851238.91,48,Konut,0,0
+Derya Kaya,62,41301.82,8,Kiraci,Memur,37163.26,6,Ihtiyac,0,0
+Ece Aslan,38,54969.77,15,Kiraci,Muhendis,101278.65,6,Ihtiyac,1,0
+Irem Sahin,28,39316.82,8,Ev Sahibi,Memur,55722.57,12,Ihtiyac,1,0
+Can Kilic,40,44355.08,5,Ev Sahibi,Satis Temsilcisi,232241.45,12,Isletme,0,1
+Ali Simsek,31,33728.61,1,Kiraci,Satis Temsilcisi,357734.72,48,Isletme,4,1
+Ece Kaya,33,70049.24,13,Aile Yani,Muhendis,166400.74,6,Ihtiyac,2,0
+Ahmet Sahin,32,26289.23,5,Kiraci,Satis Temsilcisi,137180.53,36,Isletme,0,0
+Ece Ozdemir,52,12000,25,Ev Sahibi,Esnaf,163914.28,12,Ihtiyac,0,0
+Selin Simsek,33,26139.99,9,Ev Sahibi,Satis Temsilcisi,186899.98,12,Egitim,0,0
+Damla Cetin,26,39379.3,2,Aile Yani,Memur,484630.72,24,Arac,4,1
+Ayse Kurt,61,21775.87,3,Kiraci,Teknisyen,146487.91,12,Egitim,2,1
+Irem Kaya,32,75058.28,8,Aile Yani,Muhendis,115787.83,12,Ihtiyac,0,0
+Merve Aydin,46,36492.58,12,Kiraci,Teknisyen,33044.07,24,Egitim,0,0
+Selin Yilmaz,48,57741.25,1,Ev Sahibi,Muhendis,141908.56,18,Egitim,2,0
+Hakan Kara,24,18134.43,0,Kiraci,Ogrenci,859958.48,60,Konut,1,1
+Tolga Aydin,44,70155.18,20,Ev Sahibi,Muhendis,388911.39,48,Konut,0,0
+Kaan Cetin,61,71237.1,6,Ev Sahibi,Muhendis,501639.18,36,Arac,0,0
+Ceren Simsek,50,37590.95,14,Ev Sahibi,Muhendis,388663.96,12,Arac,0,0
+Buse Koc,33,15182.63,11,Ev Sahibi,Serbest Calisan,420245.71,36,Arac,0,0
+Irem Aydin,43,37906.01,9,Kiraci,Ogretmen,986162.84,60,Konut,2,0
+Ayse Ozkan,34,27110.2,3,Kiraci,Satis Temsilcisi,216173.78,12,Egitim,0,0
+Ayse Celik,57,12000,15,Kiraci,Esnaf,198242.53,36,Egitim,0,0
+Derya Yilmaz,23,43195.04,3,Kiraci,Teknisyen,486795.09,60,Konut,1,1
+Mehmet Arslan,56,71145.44,1,Kiraci,Doktor,130186.42,12,Egitim,1,0
+Mert Kurt,40,60956.52,1,Aile Yani,Esnaf,225061.59,12,Isletme,0,0
+Irem Kara,62,40665.92,22,Kiraci,Esnaf,516998.72,48,Konut,0,0
+Oguz Demir,33,65610.28,11,Kiraci,Doktor,41663.64,36,Egitim,2,1
+Ece Sahin,42,91054.93,19,Kiraci,Muhendis,115562.94,36,Egitim,0,0
+Serkan Dogan,33,44710.82,8,Kiraci,Teknisyen,191375.5,24,Arac,2,0
+Ayse Kilic,61,31857.82,16,Kiraci,Ogretmen,38518.0,18,Egitim,0,0
+Irem Polat,24,31514.53,2,Kiraci,Ogretmen,163415.0,6,Ihtiyac,3,1
+Fatma Kurt,50,82032.65,15,Ev Sahibi,Esnaf,576695.32,24,Arac,4,0
+Deniz Yilmaz,35,39946.13,6,Ev Sahibi,Satis Temsilcisi,466234.29,48,Arac,1,0
+Kaan Sahin,43,62272.08,1,Kiraci,Muhendis,132867.27,12,Egitim,3,1
+Ece Aslan,23,35985.92,3,Aile Yani,Memur,169971.92,36,Egitim,0,0
+Fatma Kurt,41,79857.91,19,Ev Sahibi,Muhendis,447325.42,48,Arac,0,0
+Kaan Aslan,56,54727.15,9,Kiraci,Esnaf,418006.85,36,Isletme,3,1
+Pinar Ozkan,24,67033.43,0,Kiraci,Doktor,58060.84,18,Ihtiyac,0,0
+Pinar Kurt,33,73668.57,3,Ev Sahibi,Doktor,131294.99,6,Egitim,2,0
+Deniz Kara,26,29410.64,2,Kiraci,Satis Temsilcisi,210065.68,18,Egitim,0,0
+Ali Arslan,34,27001.85,5,Kiraci,Teknisyen,46240.97,36,Egitim,0,0
+Elif Yildiz,37,52949.39,7,Ev Sahibi,Muhendis,455811.08,36,Arac,2,0
+Fatma Arslan,28,38233.48,2,Ev Sahibi,Memur,1107602.48,48,Konut,0,0
+Mustafa Demir,54,58725.28,20,Ev Sahibi,Serbest Calisan,200792.23,36,Egitim,0,0
+Deniz Koc,31,16553.86,5,Kiraci,Satis Temsilcisi,153552.5,12,Isletme,0,1
+Oguz Aydin,61,47698.15,21,Ev Sahibi,Serbest Calisan,209485.93,12,Ihtiyac,1,0
+Fatma Kaya,53,102728.29,7,Ev Sahibi,Doktor,201083.85,18,Ihtiyac,0,0
+Damla Kaya,63,89427.78,10,Kiraci,Muhendis,167091.49,36,Ihtiyac,0,0
+Hakan Aslan,63,44318.2,28,Kiraci,Memur,306548.71,36,Isletme,2,0
+Derya Koc,22,50707.75,2,Kiraci,Serbest Calisan,276364.28,24,Arac,0,0
+Serkan Celik,48,30630.96,25,Kiraci,Satis Temsilcisi,415855.9,48,Arac,0,0
+Buse Simsek,62,110279.21,16,Ev Sahibi,Doktor,51907.7,24,Ihtiyac,1,0
+Ahmet Arslan,22,12000,1,Kiraci,Ogrenci,99207.2,12,Ihtiyac,2,1
+Burak Polat,38,31520.78,5,Kiraci,Satis Temsilcisi,62111.83,24,Egitim,0,1
+Merve Kurt,31,42348.77,9,Kiraci,Satis Temsilcisi,175692.99,36,Ihtiyac,1,1
+Oguz Sahin,56,75701.62,26,Kiraci,Serbest Calisan,339307.81,12,Arac,1,0
+Derya Koc,46,19910.22,11,Kiraci,Esnaf,35031.97,12,Egitim,0,0
+Ceren Demir,56,41958.93,13,Kiraci,Ogretmen,122120.83,36,Ihtiyac,0,0
+Serkan Dogan,28,31695.68,2,Ev Sahibi,Memur,404101.61,36,Arac,4,1
+Can Cetin,57,39987.83,15,Kiraci,Teknisyen,331060.46,48,Isletme,1,0
+Oguz Celik,50,41651.32,25,Ev Sahibi,Esnaf,302297.03,12,Arac,0,0
+Ahmet Demir,52,38751.34,29,Ev Sahibi,Esnaf,424062.99,48,Arac,3,0
+Hakan Kurt,60,55967.07,1,Kiraci,Ogretmen,240768.26,36,Arac,0,0
+Merve Kurt,61,28661.33,5,Kiraci,Satis Temsilcisi,134737.13,36,Isletme,1,0
+Zeynep Aslan,55,34721.54,0,Ev Sahibi,Teknisyen,185101.78,36,Ihtiyac,0,0
+Kerem Aydin,34,45642.69,7,Ev Sahibi,Teknisyen,197909.23,12,Arac,0,0
+Ali Kurt,23,12000,2,Kiraci,Ogrenci,84630.46,24,Ihtiyac,1,0
+Pinar Yilmaz,38,30862.64,2,Ev Sahibi,Memur,1030137.18,72,Konut,3,1
+Ahmet Ozdemir,27,35154.29,6,Ev Sahibi,Ogretmen,290622.18,36,Isletme,0,0
+Burak Ozturk,34,33329.24,3,Ev Sahibi,Teknisyen,66187.56,36,Ihtiyac,0,0
+Ali Demir,53,52708.72,19,Aile Yani,Satis Temsilcisi,665517.06,60,Konut,0,0
+Damla Simsek,53,73441.22,5,Ev Sahibi,Serbest Calisan,133216.36,6,Ihtiyac,0,0
+Deniz Kaya,47,32827.46,27,Aile Yani,Teknisyen,109314.47,6,Egitim,0,0
+Buse Celik,61,41385.4,27,Ev Sahibi,Ogretmen,425887.82,36,Arac,0,0
+Elif Kilic,47,31321.04,8,Aile Yani,Memur,181909.09,18,Egitim,2,0
+Pinar Aslan,31,89272.7,7,Kiraci,Doktor,439755.97,36,Isletme,2,0
+Deniz Simsek,28,83570.15,2,Kiraci,Muhendis,107220.24,18,Egitim,0,0
+Deniz Ozdemir,48,34838.76,3,Kiraci,Ogretmen,148222.42,36,Egitim,0,0
+Fatma Dogan,53,31224.72,24,Kiraci,Satis Temsilcisi,144501.0,12,Ihtiyac,2,0
+Ceren Dogan,61,27391.7,18,Ev Sahibi,Memur,79263.82,18,Ihtiyac,1,0
+Zeynep Ozdemir,45,12000,23,Kiraci,Serbest Calisan,19735.72,12,Ihtiyac,1,0
+Serkan Demir,47,123781.35,3,Ev Sahibi,Doktor,173041.41,36,Ihtiyac,1,0
+Kerem Polat,63,97941.69,29,Ev Sahibi,Doktor,143428.54,12,Ihtiyac,0,0
+Mehmet Kilic,42,12000,15,Aile Yani,Serbest Calisan,210801.71,24,Arac,1,0
+Kaan Simsek,62,25020.33,20,Kiraci,Memur,33358.57,18,Ihtiyac,0,0
+Yusuf Yilmaz,30,53749.75,5,Kiraci,Muhendis,489962.72,36,Arac,0,0
+Yusuf Polat,22,36222.59,2,Aile Yani,Ogretmen,223471.27,48,Arac,2,1
+Mustafa Cetin,55,37255.89,24,Kiraci,Satis Temsilcisi,147933.69,36,Ihtiyac,2,0
+Pinar Demir,40,66906.38,3,Ev Sahibi,Doktor,53496.84,6,Egitim,0,0
+Ahmet Yildiz,23,18037.66,1,Ev Sahibi,Ogrenci,18018.59,12,Ihtiyac,0,0
+Derya Koc,26,15921.7,2,Aile Yani,Ogrenci,122415.34,48,Isletme,0,0
+Can Ozdemir,22,73145.42,0,Kiraci,Esnaf,198864.88,12,Isletme,0,0
+Ali Kurt,35,13446.46,15,Aile Yani,Satis Temsilcisi,164288.6,36,Ihtiyac,0,0
+Hakan Arslan,25,86968.12,5,Aile Yani,Doktor,49308.87,18,Ihtiyac,1,0
+Mert Yilmaz,26,12000,2,Ev Sahibi,Ogrenci,33737.32,36,Ihtiyac,0,0
+Tolga Kaya,63,50003.52,4,Ev Sahibi,Muhendis,216243.52,18,Ihtiyac,2,0
+Can Yilmaz,44,47177.53,23,Ev Sahibi,Satis Temsilcisi,282621.57,48,Arac,0,0
+Fatma Dogan,39,43924.56,19,Ev Sahibi,Satis Temsilcisi,75612.9,18,Ihtiyac,0,0
+Tolga Kurt,33,35137.11,0,Kiraci,Memur,27985.06,36,Ihtiyac,2,1
+Oguz Koc,31,41179.98,9,Kiraci,Esnaf,150072.66,6,Ihtiyac,2,1
+Pinar Kaya,53,106170.08,6,Kiraci,Doktor,122793.38,36,Egitim,0,0
+Irem Demir,35,83516.65,15,Kiraci,Muhendis,88989.84,24,Egitim,2,0
+Mehmet Polat,24,43631.01,0,Kiraci,Ogretmen,195551.3,24,Arac,0,0
+Merve Aydin,33,34952.81,8,Ev Sahibi,Teknisyen,88382.49,24,Egitim,1,0
+Ali Yildiz,57,18660.33,12,Kiraci,Esnaf,206371.59,18,Egitim,0,0
+Pinar Kilic,62,42849.31,13,Ev Sahibi,Memur,318778.38,36,Arac,0,0
+Zeynep Yilmaz,40,38359.24,19,Aile Yani,Satis Temsilcisi,216800.86,12,Ihtiyac,2,1
+Gozde Ozdemir,54,19186.68,17,Ev Sahibi,Serbest Calisan,220248.2,36,Arac,0,0
+Mert Ozdemir,27,33563.63,6,Ev Sahibi,Esnaf,113919.3,24,Ihtiyac,2,0
+Buse Celik,41,33579.82,1,Ev Sahibi,Teknisyen,173034.81,18,Ihtiyac,2,0
+Ceren Celik,36,22916.4,0,Ev Sahibi,Serbest Calisan,293692.44,24,Arac,0,0
+Emre Kaya,47,33233.52,14,Ev Sahibi,Satis Temsilcisi,503865.73,24,Arac,0,0
+Buse Kaya,38,27278.26,2,Kiraci,Teknisyen,758784.13,48,Konut,0,0
+Can Ozkan,55,35341.83,7,Kiraci,Teknisyen,133083.74,6,Egitim,1,0
+Fatma Ozturk,60,48743.17,20,Aile Yani,Ogretmen,217982.63,24,Egitim,1,0
+Ceren Aydin,45,86901.57,4,Ev Sahibi,Doktor,209532.89,12,Ihtiyac,2,0
+Ahmet Dogan,29,30959.47,4,Ev Sahibi,Satis Temsilcisi,241710.61,36,Arac,0,0
+Emre Yilmaz,55,39915.52,1,Ev Sahibi,Memur,70612.7,24,Egitim,1,1
+Zeynep Ozdemir,45,52957.97,3,Kiraci,Satis Temsilcisi,93043.75,6,Ihtiyac,3,1
+Irem Ozkan,34,76821.86,8,Kiraci,Muhendis,204065.37,18,Ihtiyac,0,0
+Burak Yilmaz,44,37853.3,11,Aile Yani,Ogretmen,515351.79,36,Arac,2,0
+Gozde Yilmaz,23,19940.49,0,Aile Yani,Ogrenci,93352.46,36,Ihtiyac,2,1
+Elif Aydin,49,41784.52,9,Kiraci,Teknisyen,43408.19,36,Ihtiyac,1,0
+Emre Arslan,55,54785.68,29,Aile Yani,Satis Temsilcisi,206271.14,12,Ihtiyac,0,0
+Kaan Celik,31,102221.27,11,Aile Yani,Doktor,221339.24,36,Isletme,0,0
+Emre Yildiz,61,55947.46,19,Ev Sahibi,Muhendis,155912.47,18,Ihtiyac,0,0
+Emre Kurt,52,31980.63,22,Kiraci,Serbest Calisan,223703.87,24,Arac,0,0
+Ahmet Ozdemir,22,13722.37,2,Kiraci,Ogrenci,210713.31,24,Ihtiyac,2,1
+Ayse Kara,49,41590.09,12,Aile Yani,Serbest Calisan,685028.1,96,Konut,1,0
+Damla Kaya,50,36232.7,14,Aile Yani,Teknisyen,328025.04,12,Arac,0,0
+Hakan Kaya,50,110774.77,12,Ev Sahibi,Doktor,75356.04,6,Ihtiyac,1,0
+Ece Kara,54,66501.44,3,Kiraci,Muhendis,326880.02,36,Arac,0,0
+Buse Ozturk,27,27614.98,4,Kiraci,Serbest Calisan,165318.78,6,Ihtiyac,0,1
+Fatma Demir,46,37749.68,23,Aile Yani,Teknisyen,321273.15,24,Arac,3,0
+Oguz Sahin,31,85779.46,2,Kiraci,Doktor,1166821.2,60,Konut,1,1
+Emre Ozturk,38,29490.61,0,Kiraci,Muhendis,195954.1,12,Ihtiyac,0,0
+Ece Cetin,60,54464.27,19,Ev Sahibi,Memur,183124.89,12,Egitim,0,0
+Hakan Kilic,24,64633.64,4,Aile Yani,Muhendis,100476.17,12,Ihtiyac,0,0
+Oguz Polat,57,49637.1,5,Ev Sahibi,Teknisyen,172544.96,18,Ihtiyac,0,0
+Mustafa Cetin,26,29974.17,2,Aile Yani,Serbest Calisan,99820.37,12,Ihtiyac,1,0
+Ali Simsek,62,44460.56,16,Kiraci,Satis Temsilcisi,494511.38,36,Isletme,0,0
+Kerem Kurt,61,46142.67,11,Ev Sahibi,Teknisyen,773079.95,48,Konut,2,0
+Yusuf Ozturk,23,52701.95,3,Aile Yani,Muhendis,1199138.96,72,Konut,0,0
+Derya Ozturk,34,52766.89,11,Kiraci,Muhendis,295765.73,12,Arac,0,0
+Zeynep Simsek,23,40875.01,1,Aile Yani,Teknisyen,363525.2,12,Arac,1,1
+Hakan Kara,56,23724.76,28,Kiraci,Serbest Calisan,1059839.88,60,Konut,0,0
+Deniz Ozkan,58,41593.74,21,Kiraci,Muhendis,45607.51,6,Ihtiyac,0,0
+Deniz Yildiz,46,20126.71,5,Kiraci,Teknisyen,617324.49,36,Konut,0,1
+Damla Aydin,41,35711.77,6,Kiraci,Memur,56430.17,6,Ihtiyac,0,1
+Selin Kurt,43,82318.28,15,Kiraci,Doktor,193718.79,36,Ihtiyac,1,0
+Kaan Kaya,55,56240.68,3,Kiraci,Memur,32850.56,24,Egitim,2,1
+Tolga Arslan,41,68279.54,20,Ev Sahibi,Muhendis,80425.71,24,Ihtiyac,1,0
+Burak Ozdemir,61,47835.4,17,Ev Sahibi,Muhendis,44019.15,18,Ihtiyac,0,0
+Yusuf Polat,56,41685.73,14,Aile Yani,Serbest Calisan,93637.93,6,Ihtiyac,0,0
+Irem Simsek,50,27463.08,19,Ev Sahibi,Satis Temsilcisi,1037904.85,36,Konut,4,1
+Ece Simsek,51,36097.98,3,Kiraci,Muhendis,254262.4,24,Arac,0,0
+Kerem Kilic,43,38338.8,10,Kiraci,Memur,357558.76,24,Arac,0,0
+Buse Sahin,47,34046.98,26,Kiraci,Teknisyen,76934.22,24,Ihtiyac,0,0
+Irem Aydin,52,40628.07,12,Kiraci,Teknisyen,591092.35,36,Arac,0,0
+Oguz Demir,58,19654.04,26,Kiraci,Satis Temsilcisi,183514.73,12,Egitim,0,0
+Irem Celik,60,36785.35,24,Kiraci,Satis Temsilcisi,59610.41,12,Ihtiyac,2,0
+Hakan Yilmaz,31,27447.48,7,Kiraci,Esnaf,154710.94,18,Ihtiyac,0,0
+Oguz Arslan,49,52611.12,22,Ev Sahibi,Serbest Calisan,217216.44,24,Ihtiyac,2,0
+Mehmet Kilic,25,29429.04,0,Kiraci,Serbest Calisan,446271.85,24,Isletme,0,0
+Hakan Dogan,47,26674.71,12,Ev Sahibi,Satis Temsilcisi,128861.42,18,Ihtiyac,2,1
+Pinar Sahin,26,81862.3,5,Kiraci,Muhendis,595597.94,12,Arac,0,0
+Pinar Kara,60,29004.08,29,Kiraci,Serbest Calisan,107259.38,18,Egitim,0,0
+Ahmet Simsek,37,32518.29,16,Kiraci,Teknisyen,22762.33,24,Ihtiyac,1,1
+Selin Demir,55,119562.06,27,Ev Sahibi,Doktor,197432.67,6,Ihtiyac,0,0
+Oguz Demir,56,20909.09,25,Aile Yani,Satis Temsilcisi,154852.53,48,Arac,0,0
+Kaan Dogan,40,45344.64,9,Kiraci,Memur,175929.42,18,Ihtiyac,0,0
+Burak Simsek,40,75020.94,19,Ev Sahibi,Muhendis,175671.38,18,Ihtiyac,0,0
+Pinar Ozdemir,29,67159.05,9,Ev Sahibi,Muhendis,513528.31,36,Arac,2,1
+Burak Kurt,43,59076.78,2,Kiraci,Serbest Calisan,989847.1,72,Konut,1,1
+Ece Yildiz,44,63972.85,1,Ev Sahibi,Doktor,96742.68,18,Ihtiyac,0,0
+Ceren Ozkan,46,41220.5,15,Kiraci,Ogretmen,178448.35,24,Ihtiyac,1,0
+Oguz Kaya,56,40439.49,20,Kiraci,Muhendis,70881.07,18,Egitim,0,0
+Hakan Simsek,37,29548.52,6,Aile Yani,Memur,17168.49,6,Ihtiyac,2,1
+Ali Kurt,50,60338.21,11,Ev Sahibi,Muhendis,33847.96,36,Ihtiyac,1,0
+Irem Celik,29,36271.01,1,Kiraci,Satis Temsilcisi,326427.52,24,Isletme,2,0
+Kerem Arslan,26,18077.03,5,Aile Yani,Memur,151853.74,18,Egitim,0,0
+Kerem Kaya,43,39336.97,1,Ev Sahibi,Memur,215781.51,12,Ihtiyac,1,1
+Selin Celik,49,77848.67,6,Ev Sahibi,Doktor,22146.48,6,Ihtiyac,0,0
+Ece Yilmaz,31,14354.1,10,Kiraci,Serbest Calisan,158511.32,24,Ihtiyac,0,0
+Tolga Koc,47,38217.26,27,Ev Sahibi,Memur,93806.89,24,Ihtiyac,0,0
+Fatma Dogan,47,15974.2,1,Ev Sahibi,Satis Temsilcisi,582416.48,12,Arac,2,1
+Yusuf Ozturk,24,76035.02,3,Kiraci,Doktor,156212.73,24,Ihtiyac,0,0
+Kaan Ozturk,34,54199.13,0,Kiraci,Muhendis,125813.17,18,Ihtiyac,0,0
+Derya Kara,19,13068.06,0,Aile Yani,Ogrenci,245255.18,48,Arac,3,1
+Deniz Sahin,36,54680.68,2,Kiraci,Esnaf,563108.58,12,Arac,0,0
+Ahmet Yildiz,41,27112.21,3,Kiraci,Satis Temsilcisi,440381.52,72,Konut,1,0
+Mustafa Ozturk,47,47709.69,10,Ev Sahibi,Memur,212761.94,12,Ihtiyac,1,0
+Ayse Demir,31,65099.88,6,Ev Sahibi,Muhendis,134307.09,12,Ihtiyac,0,0
+Irem Aslan,23,46894.65,3,Aile Yani,Esnaf,854670.94,60,Konut,0,0
+Tolga Koc,35,25232.93,4,Kiraci,Satis Temsilcisi,344215.2,12,Isletme,1,1
+Irem Demir,41,21853.91,11,Ev Sahibi,Satis Temsilcisi,490716.59,36,Isletme,2,0
+Merve Aydin,62,40601.46,21,Ev Sahibi,Memur,187975.25,24,Ihtiyac,0,0
+Ceren Kaya,45,60867.12,9,Kiraci,Muhendis,281259.05,12,Isletme,1,0
+Burak Yildiz,53,73501.21,16,Kiraci,Esnaf,81824.32,12,Egitim,1,0
+Mert Celik,28,40757.45,3,Kiraci,Ogretmen,111553.0,24,Ihtiyac,0,0
+Can Polat,46,47310.25,11,Kiraci,Memur,180884.36,24,Isletme,0,0
+Kerem Sahin,51,35919.57,14,Ev Sahibi,Muhendis,47141.57,36,Ihtiyac,3,0
+Deniz Aydin,55,64788.96,15,Ev Sahibi,Muhendis,156526.74,48,Arac,1,0
+Ayse Cetin,59,41969.41,30,Ev Sahibi,Teknisyen,116023.47,48,Isletme,1,0
+Elif Kurt,28,37085.59,7,Kiraci,Memur,98356.71,12,Egitim,0,0
+Hakan Demir,41,49429.95,5,Kiraci,Muhendis,108242.36,12,Ihtiyac,2,0
+Derya Kilic,62,35448.05,0,Aile Yani,Satis Temsilcisi,21706.41,24,Ihtiyac,1,0
+Irem Ozkan,35,29082.13,2,Aile Yani,Teknisyen,559501.85,36,Arac,2,1
+Fatma Kara,45,40209.65,11,Ev Sahibi,Teknisyen,524005.7,60,Konut,0,0
+Selin Simsek,35,23355.69,7,Kiraci,Serbest Calisan,174507.0,36,Arac,0,0
+Merve Celik,56,46843.44,21,Ev Sahibi,Memur,452987.92,12,Arac,0,0
+Mustafa Demir,33,42705.41,4,Ev Sahibi,Memur,45330.58,12,Ihtiyac,2,0
+Hakan Yilmaz,56,46984.29,29,Ev Sahibi,Ogretmen,74760.94,6,Egitim,0,0
+Gozde Kurt,48,25065.08,18,Kiraci,Satis Temsilcisi,157857.03,36,Egitim,0,0
+Emre Arslan,38,32111.5,7,Kiraci,Doktor,87389.78,24,Ihtiyac,3,0
+Burak Ozkan,33,37486.96,13,Kiraci,Ogretmen,38968.05,18,Ihtiyac,0,0
+Fatma Yildiz,24,96209.63,2,Kiraci,Doktor,313457.18,12,Isletme,3,1
+Selin Sahin,24,21549.08,0,Aile Yani,Ogrenci,159617.53,24,Ihtiyac,2,0
+Tolga Simsek,58,42006.56,23,Kiraci,Satis Temsilcisi,1115148.3,48,Konut,1,0
+Ahmet Aslan,36,30002.19,14,Kiraci,Teknisyen,122918.94,18,Ihtiyac,0,0
+Pinar Kara,27,35990.66,6,Kiraci,Satis Temsilcisi,463378.78,36,Isletme,0,0
+Elif Kilic,22,36625.65,1,Kiraci,Memur,59217.51,24,Egitim,1,0
+Ece Arslan,49,93724.94,23,Kiraci,Doktor,57595.68,24,Ihtiyac,4,0
+Ayse Demir,59,36689.82,24,Kiraci,Serbest Calisan,50853.07,24,Ihtiyac,1,0
+Emre Ozturk,46,79457.9,9,Kiraci,Doktor,608327.22,96,Konut,1,0
+Derya Yilmaz,41,96422.72,20,Kiraci,Doktor,266862.71,48,Isletme,3,0
+Ahmet Celik,53,31130.22,2,Kiraci,Esnaf,266060.19,48,Arac,4,0
+Fatma Kurt,23,34807.92,2,Kiraci,Satis Temsilcisi,154198.96,24,Isletme,0,0
+Hakan Kilic,40,54146.43,16,Ev Sahibi,Muhendis,171761.32,36,Egitim,1,0
+Pinar Dogan,41,34154.37,8,Ev Sahibi,Esnaf,183779.54,6,Egitim,0,0
+Tolga Koc,32,41660.34,1,Aile Yani,Memur,824856.93,96,Konut,2,0
+Serkan Celik,26,46651.82,0,Kiraci,Memur,89326.56,24,Ihtiyac,2,0
+Tolga Dogan,41,84650.27,0,Ev Sahibi,Doktor,156049.67,18,Egitim,0,0
+Mustafa Cetin,29,44427.51,1,Kiraci,Satis Temsilcisi,21722.51,36,Ihtiyac,1,0
+Ceren Ozdemir,41,64743.7,21,Ev Sahibi,Muhendis,135458.62,12,Egitim,0,0
+Mustafa Sahin,39,32540.53,18,Kiraci,Serbest Calisan,555549.14,96,Konut,0,0
+Tolga Yilmaz,34,42113.98,4,Ev Sahibi,Teknisyen,1135597.28,96,Konut,2,1
+Serkan Simsek,28,113642.38,2,Kiraci,Doktor,333410.09,36,Arac,0,0
+Emre Koc,40,43701.04,17,Kiraci,Esnaf,355625.59,36,Arac,1,0
+Mert Ozkan,49,49234.4,6,Kiraci,Memur,246976.56,12,Isletme,4,1
+Ali Aslan,27,44398.13,1,Kiraci,Memur,204684.51,12,Ihtiyac,0,0
+Ayse Ozturk,47,36016.66,3,Kiraci,Teknisyen,1001076.34,96,Konut,0,0
+Hakan Aslan,60,33350.67,30,Ev Sahibi,Memur,441831.17,60,Konut,0,0
+Emre Yilmaz,25,54507.26,0,Kiraci,Muhendis,82025.96,18,Egitim,1,1
+Mustafa Kurt,51,39288.59,6,Kiraci,Esnaf,514266.72,12,Arac,3,1
+Elif Celik,42,38227.07,12,Ev Sahibi,Memur,174773.41,12,Egitim,0,0
+Serkan Aslan,29,35332.9,9,Kiraci,Memur,112561.77,12,Egitim,0,0
+Selin Simsek,24,14590.4,1,Ev Sahibi,Ogrenci,646545.27,96,Konut,0,0
+Ayse Aslan,44,53649.68,11,Ev Sahibi,Muhendis,78980.4,6,Ihtiyac,3,1
+Yusuf Celik,23,53393.78,2,Kiraci,Ogretmen,339527.68,12,Arac,1,0
+Ayse Aslan,42,43516.02,18,Kiraci,Teknisyen,116829.94,18,Ihtiyac,0,0
+Elif Ozturk,26,38682.54,6,Kiraci,Teknisyen,132571.74,12,Ihtiyac,1,0
+Serkan Simsek,43,82588.83,8,Ev Sahibi,Muhendis,178108.61,18,Ihtiyac,0,0
+Oguz Ozkan,48,41923.48,12,Kiraci,Ogretmen,546403.46,24,Arac,0,0
+Gozde Kara,62,47666.96,17,Aile Yani,Ogretmen,390646.03,12,Isletme,0,0
+Emre Aydin,41,51468.19,13,Aile Yani,Doktor,188423.23,18,Egitim,2,0
+Kerem Polat,37,43115.02,3,Kiraci,Ogretmen,114503.38,24,Ihtiyac,0,0
+Can Yildiz,23,43592.05,2,Aile Yani,Ogretmen,23657.64,24,Egitim,2,1
+Damla Demir,41,48633.94,2,Ev Sahibi,Ogretmen,33512.79,12,Egitim,0,0
+Merve Celik,59,36726.46,30,Kiraci,Teknisyen,137963.37,18,Ihtiyac,0,0
+Zeynep Aydin,35,46697.89,4,Ev Sahibi,Serbest Calisan,538304.97,12,Arac,0,1
+Ali Dogan,52,35166.64,21,Kiraci,Teknisyen,112420.47,18,Ihtiyac,2,1
+Damla Polat,25,77441.25,5,Kiraci,Muhendis,437527.08,36,Arac,3,0
+Deniz Aydin,46,51486.89,0,Aile Yani,Serbest Calisan,33501.32,12,Ihtiyac,0,0
+Burak Kara,63,34957.05,13,Ev Sahibi,Satis Temsilcisi,767938.08,72,Konut,3,0
+Elif Celik,38,62201.57,16,Kiraci,Esnaf,297045.75,12,Arac,1,0
+Burak Kara,30,24450.83,0,Kiraci,Esnaf,47353.6,36,Ihtiyac,1,0
+Hakan Sahin,48,54280.06,25,Kiraci,Serbest Calisan,50563.2,36,Ihtiyac,2,0
+Can Demir,33,52015.96,6,Aile Yani,Memur,209362.39,36,Ihtiyac,1,0
+Ceren Demir,22,14266.82,1,Kiraci,Ogrenci,267071.0,12,Arac,3,1
+Buse Celik,55,63035.94,13,Kiraci,Muhendis,251017.78,24,Arac,0,0
+Derya Ozdemir,53,52773.62,12,Kiraci,Ogretmen,213186.9,24,Isletme,0,0
+Emre Yilmaz,38,29107.38,7,Kiraci,Ogretmen,108923.64,6,Egitim,0,0
+Serkan Aslan,46,21050.69,22,Ev Sahibi,Satis Temsilcisi,25683.09,12,Egitim,0,0
+Irem Polat,24,32680.54,0,Kiraci,Satis Temsilcisi,316905.55,12,Arac,1,1
+Merve Koc,51,59293.5,4,Ev Sahibi,Serbest Calisan,79220.27,12,Ihtiyac,0,0
+Kerem Kilic,40,17446.11,8,Ev Sahibi,Serbest Calisan,197997.72,18,Ihtiyac,1,0
+Emre Ozkan,62,28373.27,25,Ev Sahibi,Serbest Calisan,111400.74,12,Ihtiyac,1,0
+Damla Koc,44,42602.64,22,Ev Sahibi,Muhendis,475845.65,60,Konut,0,0
+Burak Yildiz,39,63496.54,18,Kiraci,Esnaf,310406.16,24,Isletme,0,0
+Tolga Koc,43,26969.01,0,Ev Sahibi,Satis Temsilcisi,568116.8,12,Arac,2,1
+Mustafa Kara,52,35132.03,14,Kiraci,Esnaf,23988.63,36,Ihtiyac,3,0
+Kaan Simsek,25,52483.34,5,Aile Yani,Muhendis,421031.19,12,Arac,0,1
+Tolga Aslan,35,46363.96,5,Kiraci,Muhendis,161653.86,36,Isletme,0,0
+Derya Arslan,60,33448.46,4,Kiraci,Serbest Calisan,106315.7,24,Ihtiyac,0,0
+Elif Demir,45,54891.05,19,Ev Sahibi,Esnaf,587972.31,24,Arac,1,0
+Ceren Koc,63,43739.27,16,Ev Sahibi,Teknisyen,605334.27,48,Konut,1,0
+Mert Kurt,58,25166.24,1,Kiraci,Memur,335858.73,48,Arac,1,0
+Kerem Kilic,27,50885.49,0,Ev Sahibi,Ogretmen,95556.25,6,Ihtiyac,0,0
+Ayse Simsek,50,36248.08,19,Aile Yani,Satis Temsilcisi,529408.12,36,Konut,1,0
+Pinar Celik,23,39095.02,0,Aile Yani,Memur,332291.22,48,Arac,0,0
+Irem Kilic,47,31320.6,25,Ev Sahibi,Satis Temsilcisi,18256.48,12,Ihtiyac,2,0
+Hakan Sahin,49,20590.61,26,Ev Sahibi,Satis Temsilcisi,110002.24,24,Ihtiyac,0,0
+Damla Sahin,50,31017.65,30,Kiraci,Satis Temsilcisi,75440.44,24,Ihtiyac,0,1
+Hakan Cetin,26,12000,2,Aile Yani,Ogrenci,96934.48,36,Ihtiyac,1,0
+Oguz Koc,25,52410.85,4,Aile Yani,Ogretmen,147901.56,24,Ihtiyac,0,0
+Hakan Kilic,49,45957.32,0,Ev Sahibi,Memur,378436.18,36,Arac,3,0
+Serkan Kara,40,85482.82,12,Kiraci,Muhendis,1026576.76,48,Konut,1,0
+Kaan Demir,30,37258.2,2,Ev Sahibi,Satis Temsilcisi,597195.26,36,Arac,0,0
+Ahmet Kilic,44,54306.09,21,Kiraci,Serbest Calisan,28051.45,24,Ihtiyac,0,0
+Deniz Aydin,43,41457.5,11,Kiraci,Memur,441363.26,12,Isletme,1,0
+Ece Kara,20,16083.99,0,Aile Yani,Ogrenci,130306.94,36,Ihtiyac,0,0
+Pinar Ozturk,32,33482.36,11,Kiraci,Serbest Calisan,434400.1,60,Konut,0,1
+Pinar Ozturk,48,40626.58,24,Aile Yani,Memur,118529.66,6,Ihtiyac,0,0
+Elif Kilic,37,33247.42,4,Kiraci,Satis Temsilcisi,102908.68,24,Ihtiyac,2,0
+Merve Kilic,26,15803.29,0,Kiraci,Ogrenci,84352.24,24,Ihtiyac,4,1
+Mehmet Aslan,63,50082.48,4,Kiraci,Esnaf,911307.39,96,Konut,4,1
+Damla Ozkan,42,50946.98,11,Ev Sahibi,Serbest Calisan,380118.03,48,Isletme,1,0
+Irem Polat,44,27528.25,20,Kiraci,Satis Temsilcisi,83571.05,12,Ihtiyac,0,0
+Can Demir,41,28098.88,16,Ev Sahibi,Teknisyen,315973.06,36,Isletme,0,0
+Kaan Cetin,20,18593.9,2,Aile Yani,Ogrenci,171479.79,12,Arac,0,1
+Ahmet Kara,37,45266.71,17,Ev Sahibi,Ogretmen,182091.24,36,Egitim,1,0
+Merve Aydin,55,67198.19,18,Ev Sahibi,Muhendis,102266.89,24,Ihtiyac,0,0
+Damla Sahin,50,34170.36,2,Kiraci,Memur,327652.11,36,Arac,1,0
+Ece Koc,48,39181.57,26,Kiraci,Satis Temsilcisi,585614.31,12,Arac,1,1
+Mehmet Yildiz,24,12000,0,Kiraci,Ogrenci,23257.84,12,Egitim,0,0
+Fatma Arslan,23,48694.82,1,Ev Sahibi,Ogretmen,455622.88,24,Isletme,0,0
+Ahmet Celik,26,44906.67,6,Kiraci,Teknisyen,302020.46,48,Arac,0,0
+Irem Sahin,54,25909.51,20,Kiraci,Esnaf,230086.51,48,Isletme,0,0
+Ayse Ozkan,50,56894.57,23,Ev Sahibi,Muhendis,144172.39,18,Ihtiyac,0,0
+Deniz Demir,61,79161.48,17,Kiraci,Doktor,112546.32,6,Ihtiyac,0,0
+Burak Yilmaz,35,49338.74,7,Kiraci,Ogretmen,124376.49,18,Ihtiyac,0,0
+Pinar Yilmaz,33,51689.91,6,Kiraci,Ogretmen,215856.15,36,Ihtiyac,0,0
+Kerem Demir,48,98425.86,21,Ev Sahibi,Doktor,26992.87,24,Ihtiyac,0,0
+Damla Dogan,29,45924.19,0,Kiraci,Ogretmen,488575.49,48,Arac,3,1
+Ayse Kara,26,47542.76,3,Aile Yani,Teknisyen,128585.43,36,Ihtiyac,1,0
+Deniz Sahin,48,51826.46,14,Ev Sahibi,Ogretmen,249322.09,24,Isletme,2,0
+Elif Ozkan,22,49457.9,1,Aile Yani,Memur,27335.88,24,Ihtiyac,0,0
+Oguz Aslan,22,16753.88,2,Kiraci,Ogrenci,181470.85,12,Arac,0,1
+Emre Ozkan,25,12000,0,Kiraci,Ogrenci,85240.23,18,Egitim,4,1
+Kerem Aydin,42,39189.5,10,Kiraci,Satis Temsilcisi,153490.3,12,Isletme,1,1
+Ahmet Yildiz,53,37749.15,24,Aile Yani,Memur,125423.11,24,Egitim,1,0
+Gozde Aslan,44,58590.24,12,Kiraci,Esnaf,109851.97,12,Ihtiyac,0,0
+Ahmet Ozdemir,44,44642.72,6,Kiraci,Satis Temsilcisi,549119.25,72,Konut,4,1
+Selin Polat,34,78744.23,13,Ev Sahibi,Doktor,226714.69,24,Arac,1,0
+Oguz Polat,26,37286.04,4,Kiraci,Teknisyen,61732.86,36,Egitim,1,0
+Pinar Yilmaz,23,12000,2,Aile Yani,Ogrenci,208330.22,6,Egitim,2,1
+Pinar Cetin,55,32348.75,14,Ev Sahibi,Ogretmen,389919.95,72,Konut,0,0
+Zeynep Ozturk,58,54917.43,25,Aile Yani,Ogretmen,183498.17,24,Arac,0,0
+Mustafa Celik,49,84491.53,25,Aile Yani,Muhendis,560080.53,72,Konut,0,0
+Mehmet Dogan,37,37015.57,2,Kiraci,Teknisyen,133681.57,6,Egitim,4,0
+Zeynep Dogan,26,62965.21,6,Kiraci,Serbest Calisan,143367.97,6,Ihtiyac,0,1
+Mehmet Arslan,47,25807.88,3,Aile Yani,Serbest Calisan,880406.93,72,Konut,0,0
+Damla Polat,43,49536.63,20,Ev Sahibi,Teknisyen,54458.67,6,Ihtiyac,0,0
+Buse Ozturk,30,23029.26,10,Kiraci,Serbest Calisan,53114.3,12,Egitim,2,1
+Yusuf Simsek,63,34194.92,24,Kiraci,Memur,111252.37,36,Ihtiyac,0,0
+Ahmet Kurt,31,36317.72,0,Kiraci,Teknisyen,85482.3,12,Ihtiyac,1,1
+Mustafa Dogan,52,76977.69,22,Kiraci,Doktor,326438.76,36,Isletme,1,0
+Burak Celik,24,40115.1,3,Kiraci,Memur,142903.6,12,Ihtiyac,0,0
+Gozde Dogan,46,17723.96,6,Ev Sahibi,Esnaf,88366.77,36,Ihtiyac,0,0
+Can Simsek,45,48534.43,1,Ev Sahibi,Serbest Calisan,68709.76,12,Ihtiyac,0,0
+Burak Ozturk,38,80368.92,3,Ev Sahibi,Muhendis,444323.66,48,Konut,0,0
+Derya Kilic,55,53658.06,25,Kiraci,Satis Temsilcisi,44608.61,12,Ihtiyac,2,0
+Zeynep Kilic,49,42084.24,20,Kiraci,Ogretmen,124771.01,12,Ihtiyac,0,0
+Derya Ozdemir,54,21987.49,30,Kiraci,Serbest Calisan,1022347.64,96,Konut,0,0
+Tolga Kurt,55,44768.72,14,Kiraci,Memur,580088.35,48,Arac,0,0
+Ceren Simsek,35,41662.56,7,Ev Sahibi,Satis Temsilcisi,102129.69,24,Ihtiyac,0,0
+Fatma Ozdemir,30,31959.74,1,Ev Sahibi,Teknisyen,120013.73,18,Ihtiyac,0,0
+Elif Kilic,42,36629.94,8,Ev Sahibi,Esnaf,88614.05,6,Egitim,0,0
+Deniz Demir,36,57504.61,3,Ev Sahibi,Esnaf,153397.0,18,Ihtiyac,0,0
+Oguz Ozdemir,60,118415.37,4,Kiraci,Doktor,103413.55,36,Isletme,0,0
+Zeynep Aslan,63,23751.54,0,Kiraci,Esnaf,96488.58,12,Ihtiyac,1,1
+Mert Kurt,57,18799.99,24,Kiraci,Teknisyen,188389.34,24,Ihtiyac,1,0
+Can Kara,57,33514.74,0,Ev Sahibi,Memur,103872.46,36,Isletme,0,0
+Oguz Aslan,56,43204.31,9,Kiraci,Esnaf,161476.5,36,Isletme,0,0
+Ceren Polat,47,37542.15,12,Kiraci,Teknisyen,37270.86,36,Ihtiyac,4,1
+Yusuf Demir,57,114950.43,5,Ev Sahibi,Doktor,29245.66,24,Ihtiyac,0,0
+Oguz Kurt,25,48851.55,2,Aile Yani,Muhendis,220665.95,12,Arac,0,0
+Kaan Demir,35,44138.43,4,Aile Yani,Memur,47550.16,36,Egitim,3,0
+Merve Kara,22,27933.02,0,Aile Yani,Ogretmen,82422.75,36,Ihtiyac,2,0
+Buse Kaya,40,41094.61,20,Kiraci,Satis Temsilcisi,602831.42,96,Konut,2,0
+Elif Aydin,61,67058.19,23,Kiraci,Doktor,34584.51,6,Egitim,0,0
+Kerem Ozkan,26,39465.99,5,Aile Yani,Ogretmen,492837.36,12,Arac,4,1
+Ali Kurt,42,31906.87,13,Kiraci,Esnaf,182937.97,48,Arac,0,0
+Pinar Ozturk,22,51739.5,1,Kiraci,Memur,762045.35,36,Konut,0,0
+Serkan Kara,39,86827.44,5,Ev Sahibi,Doktor,124604.04,24,Ihtiyac,0,0
+Ahmet Ozdemir,44,86100.8,5,Kiraci,Doktor,157832.18,36,Ihtiyac,1,0
+Damla Celik,41,40640.6,14,Kiraci,Memur,1139497.47,60,Konut,3,1
+Ahmet Cetin,22,67708.49,1,Ev Sahibi,Muhendis,138641.28,24,Isletme,1,1
+Merve Celik,42,27382.41,17,Aile Yani,Esnaf,342546.13,24,Arac,0,0
+Burak Yilmaz,42,34048.81,0,Ev Sahibi,Memur,902453.25,60,Konut,0,0
+Elif Arslan,53,37567.98,3,Aile Yani,Esnaf,66647.73,6,Egitim,1,0
+Serkan Aslan,30,40657.79,5,Kiraci,Satis Temsilcisi,366548.24,12,Isletme,0,1
+Buse Kara,62,41026.53,23,Aile Yani,Memur,141351.48,6,Ihtiyac,0,0
+Tolga Aydin,25,29677.47,1,Kiraci,Teknisyen,22770.88,36,Ihtiyac,4,1
+Damla Dogan,42,58981.74,20,Kiraci,Muhendis,515719.74,12,Arac,0,0
+Ayse Aydin,25,120867.7,5,Aile Yani,Doktor,193904.69,36,Ihtiyac,0,0
+Ahmet Demir,26,85086.84,1,Aile Yani,Serbest Calisan,50603.54,36,Ihtiyac,2,0
+Mert Kurt,51,63110.89,9,Ev Sahibi,Muhendis,77135.64,36,Egitim,0,0
+Kerem Koc,45,45832.9,12,Ev Sahibi,Muhendis,103853.25,12,Egitim,2,0
+Ahmet Aslan,27,36668.54,4,Kiraci,Memur,110048.5,24,Ihtiyac,0,0
+Selin Demir,52,44923.4,6,Ev Sahibi,Ogretmen,476405.42,48,Arac,0,0
+Zeynep Kilic,41,42682.85,20,Aile Yani,Memur,149791.0,24,Isletme,0,0
+Kerem Kilic,53,29761.57,20,Kiraci,Teknisyen,394265.68,24,Isletme,0,0
+Fatma Yilmaz,63,32215.71,4,Kiraci,Satis Temsilcisi,138440.61,12,Ihtiyac,0,0
+Hakan Aslan,59,53443.66,28,Kiraci,Memur,102508.65,18,Ihtiyac,0,0
+Damla Aslan,48,45354.16,24,Ev Sahibi,Teknisyen,174221.68,18,Egitim,2,0
+Can Aslan,22,33227.73,0,Ev Sahibi,Satis Temsilcisi,122617.21,18,Egitim,1,1
+Fatma Yildiz,34,43094.33,7,Kiraci,Satis Temsilcisi,507792.34,36,Konut,1,0
+Can Ozdemir,25,12000,1,Aile Yani,Ogrenci,75090.74,24,Ihtiyac,0,1
+Ahmet Simsek,53,42073.13,21,Ev Sahibi,Ogretmen,366128.91,12,Isletme,0,0
+Ahmet Aslan,39,26955.11,15,Kiraci,Teknisyen,550568.49,36,Arac,2,0
+Oguz Aslan,25,48858.92,2,Ev Sahibi,Memur,260723.34,24,Isletme,0,0
+Merve Ozdemir,22,12000,1,Aile Yani,Ogrenci,447102.78,12,Arac,4,1
+Gozde Dogan,45,82029.18,1,Kiraci,Muhendis,114329.91,36,Ihtiyac,2,0
+Ceren Koc,20,12000,2,Aile Yani,Ogrenci,450493.6,12,Isletme,0,1
+Yusuf Ozkan,26,22926.45,0,Kiraci,Ogrenci,259510.2,24,Arac,1,0
+Mustafa Celik,23,45614.81,1,Kiraci,Memur,162430.87,24,Ihtiyac,3,0
+Oguz Sahin,62,12000,23,Kiraci,Serbest Calisan,133074.28,36,Ihtiyac,0,0
+Ceren Aslan,57,44245.45,30,Ev Sahibi,Satis Temsilcisi,32974.47,6,Ihtiyac,0,0
+Can Celik,30,46316.48,5,Ev Sahibi,Teknisyen,124798.62,24,Ihtiyac,4,1
+Fatma Sahin,60,36572.09,18,Kiraci,Teknisyen,215115.35,36,Arac,2,0
+Ece Sahin,31,26794.63,11,Kiraci,Teknisyen,78322.74,6,Egitim,0,0
+Buse Koc,35,26281.86,15,Ev Sahibi,Satis Temsilcisi,479796.9,48,Konut,2,0
+Mert Kaya,33,22092.98,13,Aile Yani,Serbest Calisan,188946.24,6,Egitim,0,1
+Oguz Koc,25,20798.28,1,Kiraci,Ogrenci,380443.47,48,Isletme,0,1
+Derya Simsek,25,30224.78,5,Aile Yani,Serbest Calisan,367098.77,24,Arac,0,0
+Can Yilmaz,58,30894.91,3,Ev Sahibi,Memur,270844.43,24,Isletme,3,1
+Selin Yildiz,20,12000,2,Aile Yani,Ogrenci,97818.77,6,Egitim,0,1
+Yusuf Polat,25,20953.08,2,Ev Sahibi,Ogrenci,518187.82,48,Arac,0,0
+Fatma Yilmaz,27,35751.95,1,Kiraci,Muhendis,132461.29,36,Ihtiyac,0,0
+Ali Simsek,52,80073.32,20,Ev Sahibi,Doktor,161322.47,36,Ihtiyac,0,0
+Ahmet Aslan,56,38970.09,25,Kiraci,Teknisyen,161318.57,6,Egitim,1,0
+Oguz Celik,60,95841.28,22,Kiraci,Doktor,41407.28,12,Ihtiyac,1,0
+Kerem Kaya,29,46263.68,8,Ev Sahibi,Muhendis,363263.75,24,Isletme,0,0
+Merve Arslan,50,19359.3,4,Kiraci,Satis Temsilcisi,240846.85,24,Isletme,1,0
+Mehmet Aydin,31,64456.64,4,Ev Sahibi,Muhendis,136315.54,18,Egitim,0,0
+Mustafa Ozkan,46,48650.03,20,Ev Sahibi,Ogretmen,102195.39,12,Ihtiyac,0,0
+Kaan Ozdemir,22,12000,2,Aile Yani,Ogrenci,101035.73,12,Egitim,0,0
+Zeynep Yilmaz,22,14378.82,0,Aile Yani,Ogrenci,298210.88,12,Arac,0,1
+Kerem Sahin,36,53539.67,8,Aile Yani,Serbest Calisan,197251.23,12,Arac,0,0
+Yusuf Simsek,53,17512.2,3,Aile Yani,Esnaf,139530.72,6,Egitim,0,0
+Zeynep Yildiz,56,29098.91,17,Kiraci,Ogretmen,16946.98,36,Ihtiyac,1,0
+Emre Aslan,39,46200.15,1,Ev Sahibi,Teknisyen,926482.94,72,Konut,1,0
+Fatma Kara,39,20790.26,13,Aile Yani,Teknisyen,145305.23,6,Ihtiyac,3,1
+Ayse Demir,26,33277.41,5,Aile Yani,Satis Temsilcisi,73599.43,24,Ihtiyac,2,1
+Elif Kurt,30,13678.42,7,Kiraci,Serbest Calisan,206111.21,12,Arac,1,0
+Kaan Yilmaz,56,14944.14,23,Kiraci,Satis Temsilcisi,499667.17,12,Isletme,1,1
+Oguz Kurt,33,32257.47,1,Kiraci,Serbest Calisan,116579.11,12,Ihtiyac,0,1
+Ceren Aydin,29,40436.69,4,Ev Sahibi,Esnaf,833515.65,48,Konut,3,0
+Hakan Kurt,24,72283.58,3,Ev Sahibi,Esnaf,109372.54,18,Ihtiyac,0,1
+Damla Yildiz,22,35787.95,0,Kiraci,Memur,264287.62,48,Isletme,0,0
+Kerem Aydin,45,30264.59,9,Kiraci,Memur,217820.7,24,Ihtiyac,0,0
+Elif Yilmaz,34,40743.78,1,Kiraci,Memur,1115848.14,48,Konut,1,0
+Oguz Ozdemir,53,35310.92,17,Ev Sahibi,Muhendis,1013286.87,72,Konut,0,0
+Gozde Aslan,28,67672.65,0,Ev Sahibi,Muhendis,25668.17,18,Egitim,0,0
+Ahmet Cetin,40,46433.88,15,Kiraci,Memur,508831.2,60,Konut,1,0
+Serkan Aydin,49,15761.41,6,Ev Sahibi,Satis Temsilcisi,869435.38,48,Konut,4,1
+Hakan Sahin,30,65680.75,6,Aile Yani,Ogretmen,427410.31,12,Arac,2,1
+Merve Arslan,36,27112.82,7,Kiraci,Satis Temsilcisi,77379.45,18,Egitim,0,0
+Serkan Cetin,25,44531.89,1,Aile Yani,Ogretmen,111771.92,36,Ihtiyac,0,0
+Selin Kilic,29,36088.16,1,Kiraci,Ogretmen,88916.59,18,Ihtiyac,1,0
+Irem Kilic,39,39050.63,6,Ev Sahibi,Ogretmen,138376.2,6,Egitim,1,0
+Hakan Ozturk,50,123829.19,29,Kiraci,Doktor,112210.7,12,Ihtiyac,0,0
+Emre Ozturk,38,54677.93,17,Ev Sahibi,Memur,1124221.8,36,Konut,0,0
+Merve Yilmaz,39,72681.75,4,Ev Sahibi,Doktor,176076.37,48,Isletme,0,0
+Merve Demir,54,66620.51,12,Kiraci,Doktor,15738.11,36,Ihtiyac,0,0
+Damla Kurt,55,38373.55,8,Kiraci,Memur,50077.36,6,Egitim,0,0
+Hakan Sahin,23,14094.27,0,Aile Yani,Ogrenci,183799.1,36,Ihtiyac,0,0
+Hakan Polat,24,22836.47,0,Kiraci,Ogrenci,199158.83,18,Ihtiyac,0,1
+Gozde Yilmaz,36,66341.88,8,Ev Sahibi,Esnaf,411274.4,12,Isletme,1,0
+Hakan Ozdemir,62,12000,19,Ev Sahibi,Serbest Calisan,134241.08,24,Ihtiyac,0,0
+Kaan Cetin,52,32238.76,2,Aile Yani,Memur,131779.89,12,Ihtiyac,1,1
+Burak Yildiz,60,51308.59,6,Ev Sahibi,Esnaf,488154.19,12,Isletme,1,1
+Tolga Yilmaz,46,51704.26,12,Kiraci,Teknisyen,23966.71,12,Egitim,1,0
+Hakan Polat,22,31275.31,0,Aile Yani,Muhendis,43542.17,36,Ihtiyac,2,0
+Yusuf Dogan,37,34682.5,1,Kiraci,Memur,24127.8,36,Ihtiyac,0,0
+Gozde Cetin,36,87881.67,0,Ev Sahibi,Doktor,203946.64,24,Ihtiyac,1,0
+Damla Celik,29,53043.48,3,Kiraci,Teknisyen,39261.95,6,Egitim,2,1
+Burak Cetin,60,32797.02,5,Kiraci,Teknisyen,182600.32,18,Ihtiyac,2,1
+Selin Kilic,26,75207.99,6,Kiraci,Serbest Calisan,80652.48,24,Egitim,0,0
+Selin Demir,49,56837.6,23,Aile Yani,Muhendis,93928.57,18,Ihtiyac,0,0
+Elif Polat,43,53438.1,4,Ev Sahibi,Esnaf,373696.03,48,Arac,0,0
+Zeynep Demir,48,22783.24,16,Kiraci,Teknisyen,549914.11,36,Konut,0,0
+Fatma Ozkan,30,46040.45,1,Aile Yani,Memur,427604.18,36,Isletme,0,0
+Deniz Cetin,36,41924.58,1,Kiraci,Ogretmen,165281.71,24,Ihtiyac,0,0
+Oguz Simsek,60,62612.1,27,Ev Sahibi,Muhendis,17557.93,24,Ihtiyac,0,0
+Kaan Sahin,41,31129.68,15,Kiraci,Esnaf,73787.66,12,Egitim,0,0
+Irem Yildiz,22,41743.92,1,Aile Yani,Teknisyen,185051.24,36,Egitim,0,0
+Elif Yildiz,27,46096.89,6,Ev Sahibi,Ogretmen,59875.81,12,Egitim,2,0
+Irem Demir,51,35025.05,15,Aile Yani,Esnaf,179684.55,24,Ihtiyac,0,0
+Mustafa Kilic,43,35352.66,0,Ev Sahibi,Teknisyen,17250.29,18,Ihtiyac,0,0
+Ceren Kaya,27,28980.15,0,Ev Sahibi,Ogretmen,208419.37,6,Ihtiyac,4,1
+Zeynep Kurt,47,78499.93,23,Kiraci,Doktor,198784.79,36,Ihtiyac,0,0
+Emre Yilmaz,46,19933.36,15,Ev Sahibi,Teknisyen,109936.78,6,Ihtiyac,3,1
+Can Sahin,32,16076.87,8,Kiraci,Esnaf,236566.12,24,Isletme,0,0
+Pinar Cetin,46,63269.55,7,Ev Sahibi,Muhendis,143696.88,24,Ihtiyac,0,1
+Tolga Arslan,27,41483.39,7,Aile Yani,Teknisyen,72424.05,18,Ihtiyac,0,1
+Serkan Kara,52,42713.03,8,Aile Yani,Ogretmen,488672.26,48,Isletme,0,0
+Zeynep Cetin,30,17323.24,7,Aile Yani,Serbest Calisan,456990.4,48,Arac,0,0
+Oguz Kaya,63,32578.45,1,Aile Yani,Satis Temsilcisi,189877.26,18,Ihtiyac,0,0
+Pinar Demir,51,49457.27,21,Kiraci,Ogretmen,285941.2,12,Isletme,0,0
+Ceren Aslan,34,37534.66,6,Aile Yani,Esnaf,466030.88,48,Arac,0,0
+Deniz Sahin,21,16179.43,2,Aile Yani,Ogrenci,403040.22,60,Konut,2,0
+Can Kaya,23,81464.73,3,Ev Sahibi,Doktor,98039.04,18,Ihtiyac,2,0
+Elif Kurt,38,89270.35,5,Aile Yani,Doktor,169401.09,12,Ihtiyac,0,0
+Selin Koc,32,16676.56,11,Kiraci,Teknisyen,826772.18,96,Konut,0,0
+Buse Polat,42,97966.9,0,Ev Sahibi,Doktor,145442.75,48,Isletme,0,0
+Ece Sahin,62,38748.22,18,Aile Yani,Satis Temsilcisi,395738.8,24,Arac,1,0
+Can Ozturk,19,15281.94,1,Aile Yani,Ogrenci,540491.17,48,Arac,1,1
+Elif Kilic,56,28211.57,13,Ev Sahibi,Memur,102818.64,12,Ihtiyac,0,0
+Elif Aslan,49,39690.82,20,Aile Yani,Ogretmen,498145.29,12,Isletme,0,1
+Ceren Cetin,61,37580.28,29,Kiraci,Muhendis,917553.61,72,Konut,0,0
+Deniz Aslan,52,85878.25,30,Aile Yani,Muhendis,519188.09,48,Arac,0,0
+Mert Kurt,38,49518.21,9,Ev Sahibi,Ogretmen,199538.39,24,Ihtiyac,0,0
+Derya Kilic,55,37231.16,26,Ev Sahibi,Serbest Calisan,103154.04,36,Egitim,4,1
+Hakan Aslan,58,62656.36,13,Aile Yani,Esnaf,200355.13,36,Ihtiyac,0,0
+Serkan Sahin,62,38701.84,18,Kiraci,Teknisyen,128345.63,18,Ihtiyac,0,0
+Elif Yilmaz,59,48442.59,4,Aile Yani,Satis Temsilcisi,93392.99,12,Ihtiyac,4,1
+Tolga Kilic,63,87317.73,28,Kiraci,Doktor,1036032.79,72,Konut,1,0
+Kerem Demir,62,24414.33,0,Ev Sahibi,Serbest Calisan,418152.5,12,Arac,0,1
+Burak Demir,45,44511.69,6,Ev Sahibi,Muhendis,211639.52,6,Ihtiyac,0,0
+Damla Dogan,50,37464.87,25,Aile Yani,Satis Temsilcisi,144398.75,6,Egitim,0,0
+Fatma Koc,19,12000,0,Kiraci,Ogrenci,124870.61,36,Egitim,0,1
+Pinar Kilic,35,53052.87,0,Kiraci,Muhendis,207036.21,48,Isletme,0,1
+Serkan Ozkan,51,36878.3,23,Aile Yani,Satis Temsilcisi,200037.26,24,Isletme,1,0
+Kerem Aslan,59,63147.89,9,Kiraci,Muhendis,350770.98,36,Arac,2,0
+Irem Aslan,58,33040.4,11,Ev Sahibi,Memur,21920.8,36,Ihtiyac,0,0
+Irem Kurt,23,42634.32,0,Aile Yani,Memur,182688.15,36,Arac,0,0
+Ali Yilmaz,22,37742.8,2,Aile Yani,Ogretmen,324656.23,48,Isletme,0,0
+Can Celik,60,48262.7,30,Ev Sahibi,Teknisyen,268700.06,48,Isletme,0,0
+Can Kaya,53,63789.4,1,Ev Sahibi,Esnaf,82009.33,24,Ihtiyac,0,1
+Ahmet Simsek,26,22096.72,1,Ev Sahibi,Ogrenci,387381.16,36,Arac,1,1
+Ali Cetin,39,33234.6,10,Kiraci,Satis Temsilcisi,140525.73,24,Ihtiyac,0,0
+Selin Celik,61,42925.03,3,Ev Sahibi,Serbest Calisan,81186.1,24,Ihtiyac,0,0
+Kaan Kilic,56,78164.62,0,Ev Sahibi,Esnaf,444183.06,60,Konut,0,0
+Irem Aslan,32,38499.92,2,Kiraci,Ogretmen,134746.71,24,Ihtiyac,1,0
+Merve Kurt,52,35520.64,21,Kiraci,Ogretmen,191309.72,36,Arac,1,0
+Gozde Aydin,35,43404.46,2,Ev Sahibi,Satis Temsilcisi,110970.83,24,Egitim,0,0
+Can Simsek,54,28226.06,27,Kiraci,Esnaf,188800.43,6,Egitim,3,1
+Fatma Aslan,22,16226.58,1,Kiraci,Ogrenci,193315.43,6,Ihtiyac,0,1
+Kaan Celik,51,41043.84,5,Kiraci,Ogretmen,203246.79,12,Arac,0,0
+Zeynep Kurt,43,33725.25,1,Ev Sahibi,Memur,567608.98,24,Arac,0,0
+Irem Ozdemir,53,22560.44,16,Kiraci,Teknisyen,187831.91,12,Isletme,2,1
+Mert Demir,39,45328.49,7,Ev Sahibi,Teknisyen,248949.73,36,Arac,0,0
+Can Kilic,60,32550.18,9,Kiraci,Satis Temsilcisi,755244.58,60,Konut,2,0
+Burak Dogan,32,27560.05,2,Aile Yani,Satis Temsilcisi,102724.12,6,Egitim,0,1
+Mustafa Yildiz,22,26216.03,2,Ev Sahibi,Satis Temsilcisi,289027.3,12,Isletme,2,1
+Yusuf Aydin,32,37418.25,12,Kiraci,Teknisyen,734723.9,60,Konut,4,1
+Selin Ozdemir,22,38007.92,1,Kiraci,Memur,192351.19,36,Egitim,0,0
+Merve Yilmaz,48,96903.74,27,Ev Sahibi,Doktor,133404.76,24,Ihtiyac,0,0
+Can Aslan,39,41805.01,17,Aile Yani,Satis Temsilcisi,269389.2,36,Arac,2,0
+Elif Ozdemir,24,34721.91,4,Aile Yani,Ogretmen,354762.45,36,Arac,0,0
+Selin Sahin,31,49574.27,8,Kiraci,Memur,74093.29,18,Ihtiyac,0,0
+Yusuf Simsek,53,71972.0,9,Kiraci,Muhendis,43232.35,18,Ihtiyac,2,0
+Tolga Ozkan,27,105300.41,4,Kiraci,Doktor,216320.81,12,Isletme,0,0
+Derya Aslan,28,48276.02,4,Ev Sahibi,Memur,544169.58,24,Arac,1,0
+Emre Cetin,41,44996.04,9,Kiraci,Teknisyen,319184.67,48,Arac,0,0
+Serkan Dogan,44,28856.48,14,Aile Yani,Teknisyen,560651.23,12,Arac,3,1
+Tolga Sahin,41,27386.56,7,Kiraci,Teknisyen,451122.09,12,Isletme,1,1
+Zeynep Yilmaz,55,41565.09,14,Ev Sahibi,Memur,142819.57,12,Isletme,2,0
+Serkan Dogan,29,26001.91,9,Ev Sahibi,Serbest Calisan,44551.14,24,Ihtiyac,0,0
+Hakan Sahin,41,45829.34,0,Ev Sahibi,Ogretmen,46369.53,6,Ihtiyac,0,0
+Ali Koc,54,31525.04,14,Ev Sahibi,Muhendis,232819.77,24,Arac,2,0
+Gozde Polat,61,20044.58,3,Ev Sahibi,Satis Temsilcisi,908845.56,48,Konut,0,0
+Can Koc,40,47890.35,3,Kiraci,Memur,463943.72,12,Arac,0,0
+Emre Yilmaz,29,33898.83,9,Ev Sahibi,Ogretmen,149724.25,24,Egitim,0,0
+Emre Kara,51,47378.34,8,Ev Sahibi,Serbest Calisan,184312.06,48,Isletme,0,0
+Emre Kilic,58,13855.72,10,Ev Sahibi,Satis Temsilcisi,909677.35,72,Konut,0,0
+Selin Aslan,21,13773.57,2,Aile Yani,Ogrenci,158042.58,36,Ihtiyac,3,1
+Irem Aslan,23,60545.46,1,Kiraci,Muhendis,81350.17,12,Egitim,4,1
+Kaan Aydin,33,77654.57,11,Kiraci,Muhendis,140440.24,6,Ihtiyac,0,0
+Ece Kilic,23,28972.41,1,Kiraci,Teknisyen,329511.86,24,Isletme,0,1
+Oguz Arslan,32,47680.56,6,Ev Sahibi,Ogretmen,143968.71,6,Egitim,0,0
+Damla Yilmaz,48,37409.64,18,Ev Sahibi,Memur,1124340.23,96,Konut,0,0
+Buse Koc,44,49252.89,19,Kiraci,Teknisyen,431461.82,12,Arac,0,0
+Merve Arslan,53,75737.25,7,Ev Sahibi,Muhendis,596412.01,60,Konut,0,0
+Pinar Yildiz,20,12000,2,Aile Yani,Ogrenci,329648.85,12,Arac,0,1
+Buse Koc,38,54394.49,0,Ev Sahibi,Serbest Calisan,123756.79,24,Isletme,0,0
+Ceren Kaya,26,58414.76,6,Aile Yani,Ogretmen,380057.76,36,Konut,3,0
+Irem Demir,52,55620.92,30,Ev Sahibi,Serbest Calisan,251360.27,36,Arac,0,0
+Pinar Aydin,25,62049.83,0,Kiraci,Muhendis,372776.49,12,Isletme,0,1
+Tolga Aslan,49,28120.42,22,Kiraci,Satis Temsilcisi,493013.82,36,Isletme,0,0
+Ceren Kaya,27,43901.0,0,Aile Yani,Ogretmen,832841.32,36,Konut,2,1
+Mehmet Demir,50,55350.79,5,Kiraci,Muhendis,499235.52,24,Isletme,1,0
+Ali Demir,56,33558.72,6,Kiraci,Muhendis,188114.92,36,Isletme,3,0
+Yusuf Aydin,39,31567.67,10,Ev Sahibi,Teknisyen,382200.67,48,Isletme,0,0
+Emre Kurt,57,51216.26,6,Kiraci,Ogretmen,63196.58,24,Ihtiyac,1,0
+Ali Yilmaz,24,33450.72,2,Aile Yani,Teknisyen,72213.96,36,Ihtiyac,0,1
+Zeynep Aslan,36,32535.2,6,Kiraci,Memur,21417.75,18,Egitim,3,0
+Tolga Dogan,38,38786.19,18,Kiraci,Serbest Calisan,192477.17,6,Egitim,2,1
+Kaan Arslan,56,15363.21,14,Kiraci,Serbest Calisan,211862.53,24,Ihtiyac,1,0
+Emre Yilmaz,39,55742.47,2,Ev Sahibi,Ogretmen,22914.27,18,Egitim,0,0
+Derya Polat,41,42834.4,18,Aile Yani,Muhendis,157770.01,12,Arac,0,0
+Selin Ozkan,25,99915.62,4,Aile Yani,Doktor,28128.92,12,Ihtiyac,0,0
+Kerem Koc,62,70556.26,5,Ev Sahibi,Muhendis,22892.86,36,Ihtiyac,2,0
+Mehmet Ozkan,25,60169.2,5,Ev Sahibi,Satis Temsilcisi,1071996.23,96,Konut,1,0
+Fatma Celik,50,46994.23,3,Ev Sahibi,Muhendis,520211.82,48,Arac,0,0
+Yusuf Sahin,60,31958.88,25,Aile Yani,Muhendis,574115.8,36,Arac,1,0
+Mehmet Arslan,59,46662.41,0,Ev Sahibi,Serbest Calisan,980736.9,96,Konut,1,0
+Zeynep Simsek,31,59718.71,6,Aile Yani,Muhendis,496927.77,48,Isletme,0,0
+Damla Kurt,60,33216.12,15,Kiraci,Esnaf,132924.97,12,Ihtiyac,0,0
+Fatma Aydin,29,23440.24,3,Kiraci,Memur,129893.71,6,Ihtiyac,3,1
+Irem Aydin,48,28116.72,7,Ev Sahibi,Memur,499401.72,48,Arac,1,0
+Irem Ozdemir,43,58607.16,10,Ev Sahibi,Esnaf,116311.05,12,Ihtiyac,2,0
+Ahmet Yildiz,38,53939.66,17,Ev Sahibi,Muhendis,433543.42,12,Isletme,1,0
+Emre Kurt,46,28101.45,13,Kiraci,Serbest Calisan,451175.2,60,Konut,1,0
+Kaan Kaya,44,75927.47,14,Kiraci,Muhendis,490947.03,24,Arac,1,0
+Buse Kurt,22,39273.96,2,Kiraci,Muhendis,51228.06,36,Ihtiyac,0,0
+Mert Arslan,25,24082.91,4,Kiraci,Teknisyen,214102.88,48,Isletme,0,0
+Emre Kaya,35,21618.33,13,Kiraci,Esnaf,73382.15,6,Ihtiyac,0,0
+Mert Yildiz,38,52546.16,3,Ev Sahibi,Ogretmen,186951.95,12,Ihtiyac,0,0
+Damla Ozkan,34,18312.37,0,Kiraci,Teknisyen,209315.35,24,Ihtiyac,1,0
+Gozde Kara,29,34001.67,1,Ev Sahibi,Ogretmen,497230.9,12,Isletme,4,1
+Kaan Aydin,42,24969.09,5,Kiraci,Satis Temsilcisi,499670.51,36,Arac,2,1
+Ali Kurt,57,47871.18,21,Aile Yani,Ogretmen,65412.31,36,Egitim,0,0
+Oguz Ozturk,31,47082.41,7,Ev Sahibi,Ogretmen,194552.11,36,Ihtiyac,2,0
+Ahmet Cetin,57,60419.47,19,Ev Sahibi,Muhendis,92959.5,36,Ihtiyac,0,0
+Merve Yildiz,36,28845.87,9,Kiraci,Serbest Calisan,126399.73,18,Egitim,0,0
+Damla Arslan,50,40120.45,10,Ev Sahibi,Memur,364245.14,36,Isletme,1,0
+Tolga Koc,53,28037.05,19,Ev Sahibi,Serbest Calisan,550414.78,48,Arac,0,0
+Kerem Dogan,50,27579.33,13,Ev Sahibi,Memur,638865.32,36,Konut,0,0
+Buse Yildiz,62,46747.02,3,Ev Sahibi,Teknisyen,19083.58,6,Egitim,2,1
+Serkan Dogan,57,27117.82,2,Kiraci,Serbest Calisan,47183.55,36,Ihtiyac,0,0
+Yusuf Yildiz,43,43576.67,13,Aile Yani,Serbest Calisan,19105.82,36,Ihtiyac,0,0
+Selin Kaya,41,89311.82,0,Ev Sahibi,Doktor,40346.78,24,Ihtiyac,1,0
+Kaan Ozdemir,26,13061.59,0,Aile Yani,Serbest Calisan,167243.66,36,Ihtiyac,1,1
+Kaan Simsek,34,32736.74,13,Kiraci,Esnaf,160544.38,36,Arac,0,0
+Hakan Simsek,40,55238.59,13,Kiraci,Memur,558449.59,24,Arac,0,0
+Kaan Aslan,20,16764.75,1,Kiraci,Ogrenci,90813.43,36,Ihtiyac,0,1
+Emre Demir,32,69494.19,3,Ev Sahibi,Muhendis,141380.14,24,Ihtiyac,0,0
+Tolga Aydin,53,37044.05,8,Aile Yani,Muhendis,156244.51,36,Ihtiyac,0,1
+Serkan Ozturk,53,12000,17,Ev Sahibi,Esnaf,367348.35,12,Arac,3,1
+Mustafa Aslan,22,50425.61,0,Kiraci,Muhendis,145465.84,48,Isletme,0,0
+Merve Koc,57,47845.01,13,Ev Sahibi,Muhendis,204003.89,18,Ihtiyac,0,0
+Fatma Simsek,31,26308.38,4,Kiraci,Satis Temsilcisi,791472.82,60,Konut,0,1
+Ayse Sahin,52,79813.72,0,Ev Sahibi,Doktor,102240.97,24,Isletme,0,0
+Ece Dogan,61,53377.05,14,Kiraci,Muhendis,237982.98,12,Isletme,3,1
+Gozde Cetin,41,28512.97,11,Ev Sahibi,Teknisyen,446715.41,12,Arac,1,1
+Can Ozdemir,58,102005.76,3,Kiraci,Doktor,409045.07,36,Arac,4,0
+Irem Koc,22,93733.05,0,Aile Yani,Doktor,48787.77,6,Ihtiyac,0,0
+Mehmet Sahin,50,30915.27,13,Kiraci,Teknisyen,129829.75,24,Ihtiyac,1,0
+Fatma Arslan,42,66642.69,16,Ev Sahibi,Esnaf,144922.83,18,Ihtiyac,1,0
+Deniz Kara,38,26006.57,3,Kiraci,Teknisyen,89965.87,24,Ihtiyac,1,0
+Elif Ozturk,34,20269.29,6,Aile Yani,Teknisyen,89003.23,12,Ihtiyac,0,0
+Ali Kilic,54,50734.76,29,Kiraci,Serbest Calisan,96650.27,18,Egitim,0,0
+Buse Yilmaz,52,25475.95,19,Kiraci,Serbest Calisan,400234.54,12,Isletme,0,1
+Damla Sahin,33,35464.07,13,Aile Yani,Satis Temsilcisi,105892.49,6,Ihtiyac,0,0
+Kerem Ozturk,23,43122.56,2,Kiraci,Satis Temsilcisi,1119866.04,96,Konut,1,0
+Ahmet Aslan,25,44157.49,0,Kiraci,Memur,50379.97,6,Ihtiyac,0,1
+Merve Cetin,22,82235.14,1,Kiraci,Doktor,157739.9,36,Egitim,3,1
+Ceren Demir,27,73447.03,2,Ev Sahibi,Doktor,17139.93,18,Ihtiyac,0,0
+Mert Arslan,63,54547.32,30,Kiraci,Esnaf,25933.74,18,Ihtiyac,0,0
+Ayse Cetin,34,45717.07,4,Ev Sahibi,Ogretmen,69231.75,24,Egitim,0,0
+Tolga Kurt,62,40940.77,21,Aile Yani,Memur,392076.95,24,Arac,4,0
+Hakan Arslan,54,102106.92,17,Ev Sahibi,Doktor,569481.77,72,Konut,0,0
+Merve Yildiz,51,36008.28,18,Kiraci,Memur,228948.82,12,Isletme,1,0
+Ahmet Yildiz,43,38074.72,10,Aile Yani,Memur,110702.45,12,Ihtiyac,1,0
+Irem Kara,49,21241.12,23,Ev Sahibi,Teknisyen,302045.22,48,Arac,0,0
+Damla Aydin,54,17701.02,3,Aile Yani,Esnaf,162849.83,24,Arac,3,0
+Serkan Kurt,58,103877.56,24,Kiraci,Doktor,33531.72,12,Ihtiyac,2,0
+Burak Kara,31,67418.83,3,Ev Sahibi,Muhendis,56681.01,6,Ihtiyac,1,0
+Deniz Kilic,32,73338.1,5,Kiraci,Muhendis,111822.72,24,Ihtiyac,2,0
+Tolga Celik,42,34961.7,4,Ev Sahibi,Memur,193900.18,36,Egitim,0,0
+Selin Simsek,60,59610.85,5,Ev Sahibi,Muhendis,868981.55,72,Konut,3,0
+Emre Koc,35,68261.78,9,Kiraci,Doktor,278233.86,48,Arac,1,0
+Kerem Cetin,47,75568.16,21,Kiraci,Doktor,165197.48,24,Ihtiyac,2,1
+Ayse Sahin,46,25032.42,21,Aile Yani,Teknisyen,497111.85,36,Arac,0,0
+Ali Polat,50,30780.43,16,Kiraci,Esnaf,314187.8,24,Arac,4,1
+Zeynep Demir,43,73801.38,22,Kiraci,Doktor,736740.96,36,Konut,0,0
+Pinar Koc,25,37922.7,4,Kiraci,Memur,182929.72,36,Ihtiyac,0,0
+Elif Yilmaz,41,43321.79,20,Kiraci,Memur,328296.56,24,Arac,0,0
+Kaan Sahin,49,28870.15,28,Kiraci,Satis Temsilcisi,184242.14,36,Ihtiyac,0,1
+Ayse Kilic,60,37905.13,23,Kiraci,Muhendis,131505.95,36,Isletme,0,0
+Kaan Ozdemir,27,50342.04,6,Kiraci,Satis Temsilcisi,346232.59,24,Isletme,1,1
+Buse Koc,49,84317.27,8,Ev Sahibi,Doktor,138947.63,12,Egitim,1,0
+Elif Ozturk,48,66106.7,21,Kiraci,Muhendis,227263.76,24,Isletme,0,0
+Mert Demir,60,25880.8,26,Kiraci,Teknisyen,364021.3,12,Arac,0,0
+Gozde Kara,53,73039.97,6,Ev Sahibi,Doktor,447314.32,12,Arac,1,0
+Fatma Demir,55,73896.19,11,Ev Sahibi,Doktor,220155.22,24,Arac,1,0
+Elif Yilmaz,40,42965.91,17,Kiraci,Esnaf,320292.98,12,Arac,0,0
+Ali Simsek,32,44241.87,12,Kiraci,Ogretmen,488076.41,48,Arac,3,0
+Tolga Kilic,62,25255.47,24,Kiraci,Satis Temsilcisi,97813.02,24,Ihtiyac,0,0
+Burak Yildiz,22,45713.04,2,Aile Yani,Memur,35156.23,36,Egitim,1,0
+Elif Ozturk,61,41962.06,7,Aile Yani,Satis Temsilcisi,165090.34,6,Egitim,0,0
+Buse Koc,45,32083.76,0,Kiraci,Satis Temsilcisi,192004.85,12,Egitim,0,0
+Mert Yildiz,34,41722.86,5,Ev Sahibi,Memur,109134.55,36,Egitim,0,0
+Burak Kara,29,44573.33,9,Aile Yani,Teknisyen,163019.48,6,Ihtiyac,0,1
+Oguz Cetin,52,16982.18,27,Aile Yani,Serbest Calisan,314936.58,12,Isletme,0,0
+Mehmet Arslan,24,12000,2,Aile Yani,Esnaf,504340.59,12,Arac,0,1
+Gozde Simsek,29,27416.39,2,Ev Sahibi,Esnaf,113931.16,18,Ihtiyac,0,0
+Mustafa Kara,53,38411.18,24,Ev Sahibi,Serbest Calisan,504318.28,36,Arac,0,0
+Tolga Sahin,40,88486.34,0,Ev Sahibi,Doktor,208682.34,12,Ihtiyac,0,0
+Serkan Kara,31,34783.16,11,Kiraci,Satis Temsilcisi,202922.3,24,Isletme,0,0
+Yusuf Sahin,38,32314.97,11,Aile Yani,Teknisyen,428307.0,24,Arac,4,1
+Buse Kurt,45,48114.75,12,Ev Sahibi,Ogretmen,228924.31,48,Arac,0,0
+Ayse Aydin,36,39543.57,4,Kiraci,Ogretmen,88082.8,24,Egitim,0,0
+Ahmet Kurt,34,29722.04,5,Ev Sahibi,Serbest Calisan,28775.53,36,Ihtiyac,4,0
+Deniz Demir,19,12241.52,1,Kiraci,Ogrenci,936244.18,48,Konut,0,1
+Burak Kaya,23,13867.12,2,Aile Yani,Ogrenci,462456.39,24,Isletme,0,1
+Mert Aydin,59,24112.36,15,Kiraci,Teknisyen,144950.67,12,Ihtiyac,0,0
+Selin Ozturk,59,47672.12,6,Ev Sahibi,Muhendis,557244.98,48,Arac,1,0
+Derya Polat,22,45699.38,1,Kiraci,Esnaf,118995.06,36,Ihtiyac,0,0
+Kerem Ozkan,39,30783.29,17,Ev Sahibi,Ogretmen,504853.24,36,Konut,0,0
+Selin Koc,26,69483.12,6,Aile Yani,Doktor,437047.34,24,Arac,0,0
+Mert Ozturk,41,42931.01,10,Kiraci,Ogretmen,184116.77,24,Isletme,0,0
+Zeynep Yildiz,61,60090.02,21,Aile Yani,Serbest Calisan,176693.47,18,Egitim,0,0
+Ceren Arslan,41,38080.93,10,Kiraci,Memur,130473.71,24,Ihtiyac,0,0
+Mehmet Cetin,30,40148.45,7,Kiraci,Memur,161917.9,18,Ihtiyac,2,1
+Elif Aslan,57,43738.24,23,Kiraci,Ogretmen,142733.83,24,Isletme,0,0
+Kaan Simsek,24,34163.17,3,Kiraci,Memur,139374.49,24,Ihtiyac,0,0
+Ayse Ozdemir,50,32829.35,29,Aile Yani,Teknisyen,215321.65,24,Ihtiyac,2,0
+Buse Arslan,57,27573.81,2,Kiraci,Teknisyen,129118.26,18,Egitim,1,1
+Tolga Demir,42,52385.07,11,Kiraci,Serbest Calisan,111006.91,24,Ihtiyac,0,0
+Serkan Ozdemir,23,48026.8,1,Kiraci,Ogretmen,171613.99,12,Arac,3,1
+Ahmet Simsek,24,44352.19,4,Kiraci,Memur,83419.28,6,Ihtiyac,1,0
+Deniz Celik,54,41998.63,27,Kiraci,Teknisyen,54131.93,6,Egitim,1,0
+Kerem Kara,31,37854.08,10,Kiraci,Memur,501500.81,48,Arac,2,0
+Yusuf Yilmaz,46,41809.72,0,Ev Sahibi,Satis Temsilcisi,333750.59,36,Isletme,0,0
+Can Simsek,58,41398.06,4,Kiraci,Serbest Calisan,124351.52,6,Ihtiyac,1,0
+Mustafa Dogan,36,40855.02,6,Aile Yani,Serbest Calisan,203575.04,18,Ihtiyac,0,0
+Ece Celik,46,17111.37,0,Kiraci,Esnaf,351065.57,48,Arac,0,0
